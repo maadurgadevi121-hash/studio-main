@@ -1,0 +1,3674 @@
+{
+  "sahil": [
+    {
+      "name": "Classic Hyderabadi Chicken Biryani",
+      "description": "A fragrant and flavorful rice dish made with marinated chicken, aromatic basmati rice, and a blend of spices, cooked in a traditional dum style.",
+      "instructions": "Marinate chicken pieces with yogurt, ginger-garlic paste, red chili powder, turmeric, garam masala, biryani masala, and salt for at least 2 hours. Soak basmati rice for 30 minutes. In a large heavy-bottomed pot, spread the marinated chicken as the bottom layer. Partially cook the soaked basmati rice (to about 70-80% doneness) with whole spices like bay leaf, cardamom, and cloves. Layer the partially cooked rice over the chicken. Garnish with fried onions, chopped fresh mint, coriander, and a drizzle of saffron milk or ghee. Seal the pot tightly with a lid or dough and cook on low heat (dum style) for 45-60 minutes until the chicken is tender and the rice is perfectly cooked and aromatic. Serve hot with raita.",
+      "generatedAt": 1760645234252
+    },
+    {
+      "name": "Aromatic Vegetable Biryani",
+      "description": "A delicious and wholesome biryani packed with mixed vegetables, fragrant basmati rice, and a medley of spices, perfect for a vegetarian meal.",
+      "instructions": "Soak basmati rice for 30 minutes. In a large pan, sauté chopped onions until golden brown. Add ginger-garlic paste, green chilies, and a mix of chopped vegetables like potatoes, carrots, green beans, peas, and cauliflower. Cook for a few minutes. Add biryani masala, turmeric, red chili powder, and yogurt. Cook until the vegetables are partially tender. Partially cook the soaked basmati rice (to about 70-80% doneness) with whole spices. In a separate heavy-bottomed pot, layer the partially cooked rice and the vegetable mixture. Garnish with fried onions, fresh mint, and coriander. Seal the pot and cook on low heat (dum style) for 30-40 minutes until the rice is fluffy and the vegetables are fully cooked. Serve hot with a side of raita.",
+      "generatedAt": 1760645234252
+    },
+    {
+      "name": "Spiced Egg Biryani",
+      "description": "A simple yet satisfying biryani featuring hard-boiled eggs cooked with aromatic rice and a rich, spicy gravy, offering a unique flavor profile.",
+      "instructions": "Hard boil eggs, peel them, and make small slits on the surface. Lightly fry the eggs in oil until they turn golden brown. In the same pan, sauté sliced onions until golden. Add ginger-garlic paste, green chilies, and chopped tomatoes. Cook until the tomatoes are soft and mushy. Add biryani masala, red chili powder, turmeric, garam masala, and a little water to form a thick gravy. Gently add the fried hard-boiled eggs to the gravy and mix well. Partially cook basmati rice (to about 70-80% doneness) with whole spices. In a heavy-bottomed pot, layer the partially cooked rice with the egg gravy. Garnish with fried onions, chopped fresh mint, and coriander. Seal the pot and cook on low heat (dum style) for 25-35 minutes until the rice is cooked through and the flavors are well combined. Serve hot with raita.",
+      "generatedAt": 1760645234252
+    },
+    {
+      "name": "Paneer Bhurji with Bell Peppers",
+      "description": "A quick and flavorful Indian scramble made with crumbled paneer, sautéed bell peppers, and onions, perfect for a light meal.",
+      "instructions": "1. Finely chop onions and bell peppers. Crumble the paneer.2. Heat a little oil in a pan. Add the chopped onions and sauté until translucent.3. Add the chopped bell peppers and cook for 3-5 minutes until they are slightly tender-crisp.4. Add crumbled paneer and a pinch of salt. Mix well and cook for another 2-3 minutes, ensuring all ingredients are heated through.5. Serve hot, optionally garnished with a side of fresh lettuce leaves.",
+      "ingredients": [
+        "Paneer",
+        "Bell Peppers",
+        "Onions",
+        "Lettuce (optional, for serving)"
+      ],
+      "generatedAt": 1760686354556
+    },
+    {
+      "name": "Fresh Paneer and Veggie Salad",
+      "description": "A refreshing and healthy salad featuring cubes of paneer, crisp bell peppers, and fresh lettuce, tossed with a light dressing.",
+      "instructions": "1. Wash and chop the lettuce into bite-sized pieces. Dice the bell peppers and onions into small, uniform pieces. Cut the paneer into small cubes.2. In a large mixing bowl, combine the chopped lettuce, diced bell peppers, diced onions, and paneer cubes.3. For a simple dressing, you can use a squeeze of lemon juice, a drizzle of olive oil (if available), and a pinch of salt and pepper (if available).4. Pour the dressing over the salad ingredients and toss gently to combine everything thoroughly.5. Serve immediately as a light lunch or side dish.",
+      "ingredients": [
+        "Paneer",
+        "Bell Peppers",
+        "Onions",
+        "Lettuce"
+      ],
+      "generatedAt": 1760686354556
+    },
+    {
+      "name": "Paneer & Bell Pepper Lettuce Wraps",
+      "description": "Savory sautéed paneer and colorful bell peppers, seasoned and served in crisp lettuce cups for a light, customizable, and flavorful meal.",
+      "instructions": "1. Slice the paneer, bell peppers, and onions into thin strips.2. Heat a pan over medium heat with a little oil (if available). Add the onion strips and sauté for 3-4 minutes until softened.3. Add the bell pepper strips to the pan and continue to cook for another 4-5 minutes until they are tender-crisp.4. Add the paneer strips to the pan. Cook for 2-3 minutes, stirring occasionally, until the paneer is lightly browned. Season with a pinch of salt.5. Carefully separate the lettuce leaves to form individual cups.6. Spoon the hot paneer and bell pepper mixture into each lettuce cup.7. Serve the wraps immediately, allowing guests to assemble their own.",
+      "ingredients": [
+        "Paneer",
+        "Bell Peppers",
+        "Onions",
+        "Lettuce"
+      ],
+      "generatedAt": 1760686354556
+    },
+    {
+      "name": "Samosa Chaat",
+      "description": "A popular Indian street food, samosa chaat is a delightful savory snack made by breaking down samosas and layering them with various chutneys, cool yogurt, and aromatic spices.",
+      "instructions": "Break 1-2 samosas into bite-sized pieces and place them in a serving bowl. Drizzle generously with plain yogurt, followed by tamarind chutney and mint chutney. Sprinkle with a pinch of chaat masala, red chili powder, and cumin powder. Garnish with finely chopped red onion, sev (crispy chickpea noodles), and fresh coriander leaves before serving immediately.",
+      "ingredients": [
+        "Samosa",
+        "Plain yogurt",
+        "Tamarind chutney",
+        "Mint chutney",
+        "Chaat masala",
+        "Red chili powder",
+        "Cumin powder",
+        "Red onion",
+        "Sev",
+        "Fresh coriander"
+      ],
+      "generatedAt": 1760686415757
+    },
+    {
+      "name": "Samosa Sandwich",
+      "description": "A quick and delicious snack, this sandwich features a mashed samosa filling, complemented by tangy chutneys, all nestled between slices of bread.",
+      "instructions": "Gently mash 1-2 samosas with a fork. On two slices of bread, spread a layer of mint chutney on one slice and tamarind chutney on the other. Place the mashed samosa mixture evenly on the bread slice with mint chutney, then cover with the other bread slice. For extra crispiness, butter the outer sides of the sandwich and grill or toast until golden brown.",
+      "ingredients": [
+        "Samosa",
+        "Bread slices",
+        "Mint chutney",
+        "Tamarind chutney",
+        "Butter (optional)"
+      ],
+      "generatedAt": 1760686415757
+    },
+    {
+      "name": "Spiced Samosa Crumble Stir-fry",
+      "description": "Transform leftover samosas into a flavorful and quick stir-fry. Samosas are crumbled and sautéed with aromatic spices and a touch of fresh vegetables.",
+      "instructions": "Crumble 2-3 samosas into small, uneven pieces. Heat 1 tablespoon of cooking oil in a pan or wok over medium heat. Add 1/2 teaspoon mustard seeds and let them splutter. Then add 1/2 teaspoon cumin seeds and let them sizzle. Add 1/2 finely chopped red onion, 1 teaspoon grated ginger, 1/2 teaspoon minced garlic, and 1 green chili (finely chopped). Sauté until the onion is translucent. Stir in 1/4 cup chopped bell pepper (any color, optional) and cook for 2-3 minutes. Add the crumbled samosa pieces to the pan. Sprinkle with 1/2 teaspoon garam masala, 1/4 teaspoon turmeric powder, and salt to taste. Stir-fry for 3-5 minutes, ensuring the samosa pieces are heated through and slightly crispy. Garnish with fresh coriander before serving.",
+      "ingredients": [
+        "Samosa",
+        "Cooking oil",
+        "Mustard seeds",
+        "Cumin seeds",
+        "Red onion",
+        "Ginger",
+        "Garlic",
+        "Green chili",
+        "Bell pepper (optional)",
+        "Garam masala",
+        "Turmeric powder",
+        "Salt",
+        "Fresh coriander"
+      ],
+      "generatedAt": 1760686415757
+    },
+    {
+      "name": "गुलाब जामुन संडे",
+      "description": "एक स्वादिष्ट फ़्यूज़न मिठाई जिसमें गर्म गुलाब जामुन के टुकड़े क्रीमी वनीला आइसक्रीम के साथ परतदार होते हैं, ऊपर से मेवों और गुलाब सिरप की बूँदों से सजाया जाता है।",
+      "instructions": "गुलाब जामुन को आधा या चौथाई काट लें। गुलाब जामुन को उसके सिरप में हल्का गर्म करें। एक सर्विंग ग्लास में, वनीला आइसक्रीम के स्कूप्स के साथ गर्म गुलाब जामुन के टुकड़ों की परत लगाएं। परतों को दोहराएं। कटे हुए पिस्ता या बादाम और गुलाब सिरप या गुलाब जामुन के सिरप की एक बूंद से सजाएं। तुरंत परोसें।",
+      "ingredients": [
+        "Gulab Jamun",
+        "Vanilla Ice Cream",
+        "Chopped Pistachios",
+        "Chopped Almonds",
+        "Rose Syrup (optional)"
+      ],
+      "generatedAt": 1760686493120
+    },
+    {
+      "name": "गुलाब जामुन रबड़ी पार्फे",
+      "description": "एक शाही परतदार मिठाई जिसमें रबड़ी की गाढ़ी, मीठी दूधिया मिठास को मुलायम, चाशनी में डूबे गुलाब जामुन के साथ मिलाकर बनावट और स्वाद का एक सामंजस्यपूर्ण मिश्रण तैयार किया गया है।",
+      "instructions": "रबड़ी तैयार करें या मंगवा लें। गुलाब जामुन को छोटे टुकड़ों में काट लें। एक लंबे गिलास में, रबड़ी और गुलाब जामुन के टुकड़ों की परतें बारी-बारी से जमाएं। अगर चाहें तो थोड़ा अतिरिक्त गुलाब जामुन का सिरप ऊपर से डाल सकते हैं। परोसने से कम से कम 30 मिनट पहले ठंडा करें। केसर के धागों या कटे हुए मेवों से सजाएं।",
+      "ingredients": [
+        "Gulab Jamun",
+        "Rabri (thickened sweetened milk)",
+        "Saffron Strands (optional)",
+        "Chopped Dry Fruits (optional)"
+      ],
+      "generatedAt": 1760686493120
+    },
+    {
+      "name": "गुलाब जामुन ट्राइफल",
+      "description": "एक शानदार मिठाई जिसमें मुलायम गुलाब जामुन, मलाईदार कस्टर्ड और ताजे फल की परतें हैं, जो स्वाद और बनावट का एक अनुपम संगम बनाती है।",
+      "instructions": "वनीला या केसर कस्टर्ड तैयार करें और इसे ठंडा होने दें। यदि उपयोग कर रहे हैं, तो एक ट्राइफल बाउल के तल को स्पंज केक के टुकड़ों से बिछाएं। गुलाब जामुन को आधे या चौथाई हिस्सों में काट लें। केक के ऊपर (या यदि केक का उपयोग नहीं कर रहे हैं तो सीधे तले में) गुलाब जामुन की एक परत बिछाएं। गुलाब जामुन के ऊपर तैयार कस्टर्ड की एक उदार परत डालें। यदि चाहें तो आम या बेरी जैसे ताजे फलों की एक परत डालें। परतों को दोहराएं, अंत में कस्टर्ड होना चाहिए। इसे कई घंटों के लिए अच्छी तरह से ठंडा करें। परोसने से पहले इसे और गुलाब जामुन के टुकड़ों, फलों और कटे हुए मेवों से सजाएँ।",
+      "ingredients": [
+        "Gulab Jamun",
+        "Vanilla Custard",
+        "Sponge Cake (optional)",
+        "Fresh Fruits (e.g., mangoes, berries)",
+        "Chopped Nuts"
+      ],
+      "generatedAt": 1760686493120
+    },
+    {
+      "name": "Gulab Jamun Sundae",
+      "description": "A delightful fusion dessert featuring warm gulab jamun pieces layered with creamy vanilla ice cream, topped with nuts and a drizzle of rose syrup.",
+      "instructions": "Cut gulab jamun into halves or quarters. Slightly warm the gulab jamun in its syrup. In a serving glass, layer scoops of vanilla ice cream with warm gulab jamun pieces. Repeat layers. Garnish with chopped pistachios or almonds and a drizzle of rose syrup or gulab jamun syrup. Serve immediately.",
+      "ingredients": [
+        "Gulab Jamun",
+        "Vanilla Ice Cream",
+        "Chopped Pistachios",
+        "Chopped Almonds",
+        "Rose Syrup (optional)"
+      ],
+      "generatedAt": 1760686495613
+    },
+    {
+      "name": "Gulab Jamun Rabri Parfait",
+      "description": "A decadent layered dessert combining the rich, reduced milk sweetness of rabri with soft, syrup-soaked gulab jamun, creating a harmonious blend of textures and flavors.",
+      "instructions": "Prepare or procure rabri. Cut gulab jamun into small pieces. In a tall glass, alternate layers of rabri and gulab jamun pieces. You can drizzle a little extra gulab jamun syrup if desired. Chill for at least 30 minutes before serving. Garnish with saffron strands or chopped dry fruits.",
+      "ingredients": [
+        "Gulab Jamun",
+        "Rabri (thickened sweetened milk)",
+        "Saffron Strands (optional)",
+        "Chopped Dry Fruits (optional)"
+      ],
+      "generatedAt": 1760686495613
+    },
+    {
+      "name": "Gulab Jamun Trifle",
+      "description": "An elegant dessert featuring layers of soft gulab jamun, creamy custard, and fresh fruits, creating a symphony of flavors and textures.",
+      "instructions": "Prepare vanilla or saffron custard and let it cool. If using, line the bottom of a trifle bowl with pieces of sponge cake. Cut gulab jamun into halves or quarters. Arrange a layer of gulab jamun over the cake (or directly at the bottom if not using cake). Pour a generous layer of prepared custard over the gulab jamun. Add a layer of fresh fruits like mangoes or berries if desired. Repeat layers, ending with custard. Chill thoroughly for several hours. Garnish with more gulab jamun pieces, fruits, and chopped nuts before serving.",
+      "ingredients": [
+        "Gulab Jamun",
+        "Vanilla Custard",
+        "Sponge Cake (optional)",
+        "Fresh Fruits (e.g., mangoes, berries)",
+        "Chopped Nuts"
+      ],
+      "generatedAt": 1760686495613
+    },
+    {
+      "name": "गुलाब जामुन के साथ रबड़ी",
+      "description": "गरम, चाशनीदार गुलाब जामुन का गाढ़ी, मलाईदार रबड़ी के साथ एक उत्कृष्ट भारतीय मिठाई का मेल।",
+      "instructions": "गुलाब जामुन को हल्का गरम करें (यदि पहले से गरम न हों तो)। परोसने वाले कटोरे में रबड़ी डालें। रबड़ी के ऊपर 1-2 गरम गुलाब जामुन रखें। यदि चाहें तो कटे हुए पिस्ता या बादाम से सजाएँ। तुरंत परोसें।",
+      "ingredients": [
+        "Gulab Jamun",
+        "Rabri",
+        "Pistachios (optional)",
+        "Almonds (optional)"
+      ],
+      "generatedAt": 1760686566470
+    },
+    {
+      "name": "गुलाब जामुन ट्राइफ़ल",
+      "description": "गुलाब जामुन, व्हिप्ड क्रीम, और स्पंज केक या ताज़े फल की परतों वाला एक शानदार फ़्यूज़न मिठाई।",
+      "instructions": "गुलाब जामुन को चौकोर टुकड़ों में काट लें या हल्का मैश कर लें। एक कांच के ट्राइफल बाउल या अलग-अलग गिलासों में परतें बनाएं: सबसे पहले गुलाब जामुन के टुकड़ों की एक परत लगाएं, उसके ऊपर फेटी हुई क्रीम की एक परत। वैकल्पिक रूप से, सादे स्पंज केक या ताजे फलों (जैसे बेरी या आम) की एक परत भी डाल सकते हैं। इन परतों को दोहराएं, सबसे ऊपर फेटी हुई क्रीम की परत से खत्म करें। परोसने से पहले कम से कम 2 घंटे के लिए ठंडा करें। एक साबुत गुलाब जामुन या कटे हुए मेवों से सजाएं।",
+      "ingredients": [
+        "Gulab Jamun",
+        "Whipped Cream",
+        "Sponge Cake (optional)",
+        "Fresh Berries (optional)",
+        "Mango (optional)",
+        "Chopped Nuts (optional)"
+      ],
+      "generatedAt": 1760686566470
+    },
+    {
+      "name": "गुलाब जामुन कुल्फी",
+      "description": "पारंपरिक भारतीय कुल्फी पर एक अनूठा प्रयोग, जहाँ गुलाब जामुन के टुकड़े मलाईदार कुल्फी में मिलाए जाते हैं।",
+      "instructions": "अपनी पसंदीदा कुल्फी बेस तैयार करें (आमतौर पर दूध, क्रीम, चीनी, मेवे, इलायची) या बाजार से खरीदा हुआ मिश्रण इस्तेमाल करें। गुलाब जामुन को छोटे टुकड़ों में काट लें। एक बार जब कुल्फी बेस आंशिक रूप से जम जाए या ठंडा हो जाए, तो कटे हुए गुलाब जामुन के टुकड़े इसमें मिला दें। मिश्रण को कुल्फी मोल्ड्स या फ्रीजर-सुरक्षित कंटेनर में डालें। जमने तक फ्रीज करें, कम से कम 6-8 घंटे या रात भर। परोसने के लिए, कुल्फी को मोल्ड से निकालें और आनंद लें।",
+      "ingredients": [
+        "Gulab Jamun",
+        "Milk",
+        "Cream",
+        "Sugar",
+        "Cardamom",
+        "Pistachios (for kulfi base, optional)",
+        "Saffron (for kulfi base, optional)"
+      ],
+      "generatedAt": 1760686566470
+    },
+    {
+      "name": "Gulab Jamun with Rabri",
+      "description": "A classic Indian dessert pairing warm, syrupy gulab jamuns with rich, creamy rabri.",
+      "instructions": "Gently warm the gulab jamuns (if not already warm). Spoon rabri into serving bowls. Place 1-2 warm gulab jamuns over the rabri. Garnish with chopped pistachios or almonds if desired. Serve immediately.",
+      "ingredients": [
+        "Gulab Jamun",
+        "Rabri",
+        "Pistachios (optional)",
+        "Almonds (optional)"
+      ],
+      "generatedAt": 1760686570100
+    },
+    {
+      "name": "Gulab Jamun Trifle",
+      "description": "A delightful fusion dessert with layers of gulab jamuns, whipped cream, and sponge cake or fresh fruit.",
+      "instructions": "Cube or slightly mash the gulab jamuns. In a glass trifle bowl or individual glasses, create layers: start with a layer of cubed gulab jamun, followed by a layer of whipped cream. Optionally, add a layer of plain sponge cake or fresh fruit (like berries or mango). Repeat the layers, finishing with whipped cream on top. Chill for at least 2 hours before serving. Garnish with a whole gulab jamun or chopped nuts.",
+      "ingredients": [
+        "Gulab Jamun",
+        "Whipped Cream",
+        "Sponge Cake (optional)",
+        "Fresh Berries (optional)",
+        "Mango (optional)",
+        "Chopped Nuts (optional)"
+      ],
+      "generatedAt": 1760686570100
+    },
+    {
+      "name": "Gulab Jamun Kulfi",
+      "description": "A unique take on traditional Indian ice cream, where pieces of gulab jamun are incorporated into creamy kulfi.",
+      "instructions": "Prepare your favorite kulfi base (typically milk, cream, sugar, nuts, cardamom) or use a store-bought mix. Chop the gulab jamuns into small pieces. Once the kulfi base is partially set or chilled, fold in the chopped gulab jamun pieces. Pour the mixture into kulfi molds or a freezer-safe container. Freeze until solid, at least 6-8 hours or overnight. To serve, unmold the kulfi and enjoy.",
+      "ingredients": [
+        "Gulab Jamun",
+        "Milk",
+        "Cream",
+        "Sugar",
+        "Cardamom",
+        "Pistachios (for kulfi base, optional)",
+        "Saffron (for kulfi base, optional)"
+      ],
+      "generatedAt": 1760686570100
+    },
+    {
+      "name": "फुलकोबी मंचूरियन",
+      "description": "एक लोकप्रिय भारतीय-चिनी पदार्थ ज्यात कुरकुरीत तळलेली फुलकोबी मसालेदार, आंबट चटणीत घोळवली जाते.",
+      "instructions": "1. फुलकोबीचे छोटे तुरे करून धुवून घ्या.2. एका भांड्यात मैदा, कॉर्नफ्लोर, मीठ, काळी मिरी आणि थोडे पाणी घालून घट्ट मिश्रण तयार करा.3. फुलकोबीचे तुरे या मिश्रणात बुडवून गरम तेलात सोनेरी आणि कुरकुरीत होईपर्यंत तळून घ्या.4. एका वेगळ्या पॅनमध्ये थोडे तेल गरम करून त्यात चिरलेले आले, लसूण, हिरवी मिरची आणि कांदा परतून घ्या.5. सिमला मिरची आणि हिरवे कांदे घालून काही मिनिटे शिजवा.6. सोया सॉस, चिली सॉस, टोमॅटो केचप, व्हिनेगर, थोडे पाणी आणि साखर घाला.7. कॉर्नफ्लोर आणि पाण्याचे पातळे मिश्रण करून सॉसमध्ये मिसळा जेणेकरून ते घट्ट होईल.8. तळलेली फुलकोबी सॉसमध्ये घालून चांगले मिसळा.9. गरमागरम सर्व्ह करा, हिरव्या कांद्याने सजवा.",
+      "ingredients": [
+        "फुलकोबी- मैदा- कॉर्नफ्लोर- मीठ- काळी मिरी- तेल- आले- लसूण- हिरवी मिरची- कांदा- सिमला मिरची- सोया सॉस- चिली सॉस- टोमॅटो केचप- व्हिनेगर- साखर- हिरवे कांदे"
+      ],
+      "generatedAt": 1760726642412
+    },
+    {
+      "name": "पनीर मंचुरियन",
+      "description": "मऊ पनीरचे तुकडे कुरकुरीत तळून मसालेदार आणि चविष्ट मंचुरियन सॉसमध्ये मिसळले जातात, जे एक स्वादिष्ट स्टार्टर आहे.",
+      "instructions": "1. पनीरचे चौकोनी तुकडे करून घ्या.2. एका भांड्यात मैदा, कॉर्नफ्लोर, मीठ आणि काळी मिरी एकत्र करून घट्ट पीठ तयार करा.3. पनीरचे तुकडे पिठात घोळवून गरम तेलात सोनेरी होईपर्यंत तळून घ्या.4. एका वेगळ्या पॅनमध्ये चिरलेले आले, लसूण, हिरवी मिरची आणि कांदा परतून घ्या.5. सिमला मिरची आणि स्प्रिंग ओनियन घालून काही मिनिटे शिजवा.6. सोया सॉस, चिली सॉस, टोमॅटो केचप, व्हिनेगर, थोडे पाणी आणि साखर घाला.7. कॉर्नफ्लोर आणि पाण्याचे पातळ मिश्रण तयार करून सॉसमध्ये मिसळा जेणेकरून तो घट्ट होईल.8. तळलेले पनीर सॉसमध्ये घालून चांगले मिसळा.9. गरमागरम सर्व्ह करा, हिरव्या कांद्याने सजवा.",
+      "ingredients": [
+        "पनीर- मैदा- कॉर्नफ्लोर- मीठ- काळी मिरी- तेल- आले- लसूण- हिरवी मिरची- कांदा- सिमला मिरची- सोया सॉस- चिली सॉस- टोमॅटो केचप- व्हिनेगर- साखर- हिरवा कांदा"
+      ],
+      "generatedAt": 1760726642412
+    },
+    {
+      "name": "वेजिटेबल मंचूरियन",
+      "description": "विभिन्न बारीक कटी सब्जियों से बने मंचूरियन बॉल्स को एक तीखे और मीठे सॉस में परोसा जाता है, जो एक उत्तम साइड डिश या स्टार्टर है।",
+      "instructions": "1. पत्ता गोभी, गाजर, बीन्स और प्याज जैसी सब्जियों को बारीक काट लें या कद्दूकस कर लें।2. कटी हुई सब्जियों को एक कटोरे में लें, उसमें मैदा, कॉर्नफ्लोर, नमक, काली मिर्च और अदरक-लहसुन का पेस्ट मिलाएं।3. मिश्रण से छोटे-छोटे बॉल्स बनाएं।4. इन बॉल्स को गरम तेल में सुनहरा और कुरकुरा होने तक तल लें।5. एक अलग पैन में, थोड़ा तेल गरम करें, कटा हुआ अदरक, लहसुन, हरी मिर्च और प्याज भूनें।6. शिमला मिर्च और स्प्रिंग ओनियन डालें और कुछ मिनट के लिए पकाएं।7. सोया सॉस, चिली सॉस, टोमैटो केचप, सिरका, थोड़ा पानी और चीनी डालें।8. कॉर्नफ्लोर और पानी का पतला घोल बनाकर सॉस में मिलाएं ताकि वह गाढ़ा हो जाए।9. तले हुए वेजिटेबल बॉल्स को सॉस में डालें और अच्छी तरह मिलाएं।10. गरमागरम परोसें, हरे प्याज से गार्निश करें।",
+      "ingredients": [
+        "पत्ता गोभी",
+        "गाजर",
+        "बीन्स",
+        "प्याज",
+        "मैदा",
+        "कॉर्नफ्लोर",
+        "नमक",
+        "काली मिर्च",
+        "अदरक-लहसुन का पेस्ट",
+        "तेल",
+        "अदरक",
+        "लहसुन",
+        "हरी मिर्च",
+        "शिमला मिर्च",
+        "सोया सॉस",
+        "चिली सॉस",
+        "टोमैटो केचप",
+        "सिरका",
+        "चीनी",
+        "हरे प्याज"
+      ],
+      "generatedAt": 1760726642412
+    },
+    {
+      "name": "Classic Roasted Chicken",
+      "description": "A simple yet delicious whole roasted chicken, perfect for a family meal with minimal effort.",
+      "servings": 6,
+      "prepTime": 15,
+      "cookTime": 75,
+      "totalTime": 90,
+      "ingredients": [
+        {
+          "item": "Whole chicken",
+          "amount": "1 (3-4 lb)"
+        },
+        {
+          "item": "Olive oil",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Salt",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Garlic powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Onion powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Paprika",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Fresh rosemary sprigs",
+          "amount": "2-3",
+          "notes": "Optional"
+        }
+      ],
+      "instructions": [
+        "Preheat your oven to 400°F (200°C). Remove the giblets from the chicken cavity and pat the chicken dry with paper towels.",
+        "In a small bowl, combine salt, black pepper, garlic powder, onion powder, and paprika.",
+        "Place the chicken in a roasting pan. Drizzle with olive oil and rub the seasoning mixture all over the chicken, including under the skin if desired.",
+        "If using, tuck the fresh rosemary sprigs into the cavity.",
+        "Roast for 1 hour and 15 minutes, or until a meat thermometer inserted into the thickest part of the thigh (without touching bone) reads 165°F (74°C).",
+        "If the skin is browning too quickly, you can loosely tent it with aluminum foil.",
+        "Once cooked, remove the chicken from the oven and let it rest for 10-15 minutes before carving. This helps the juices redistribute, ensuring a more tender chicken.",
+        "Carve the chicken into pieces and serve warm with your favorite side dishes like roasted vegetables or mashed potatoes."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760820739087
+    },
+    {
+      "name": "Quick Chicken and Vegetable Stir-fry",
+      "description": "A vibrant and healthy stir-fry with tender chicken and crisp vegetables, ready in under 30 minutes.",
+      "servings": 4,
+      "prepTime": 15,
+      "cookTime": 12,
+      "totalTime": 27,
+      "ingredients": [
+        {
+          "item": "Boneless, skinless chicken breast",
+          "amount": "1.5 lbs",
+          "notes": "Cut into 1-inch pieces"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Sesame oil",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Cornstarch",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Bell peppers (red, yellow, or orange)",
+          "amount": "2",
+          "notes": "Sliced"
+        },
+        {
+          "item": "Broccoli florets",
+          "amount": "2 cups"
+        },
+        {
+          "item": "Carrots",
+          "amount": "2 large",
+          "notes": "Julienned or thinly sliced"
+        },
+        {
+          "item": "Fresh ginger",
+          "amount": "1 tablespoon",
+          "notes": "Minced"
+        },
+        {
+          "item": "Garlic",
+          "amount": "2 cloves",
+          "notes": "Minced"
+        },
+        {
+          "item": "Rice vinegar",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Brown sugar",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Vegetable oil",
+          "amount": "2 tablespoons"
+        }
+      ],
+      "instructions": [
+        "In a medium bowl, whisk together 2 tablespoons of soy sauce, sesame oil, and cornstarch. Add the chicken pieces and toss to coat. Let marinate for 10 minutes.",
+        "In a small bowl, whisk together the remaining soy sauce, rice vinegar, and brown sugar to make the stir-fry sauce.",
+        "Heat 1 tablespoon of vegetable oil in a large skillet or wok over medium-high heat. Add the marinated chicken and cook for 3-5 minutes, until browned and cooked through. Remove chicken from the skillet and set aside.",
+        "Add the remaining 1 tablespoon of vegetable oil to the skillet. Add bell peppers, broccoli, and carrots. Stir-fry for 3-4 minutes until vegetables are crisp-tender.",
+        "Add minced ginger and garlic to the vegetables and stir-fry for 1 minute until fragrant.",
+        "Return the cooked chicken to the skillet with the vegetables. Pour the prepared stir-fry sauce over everything.",
+        "Toss everything together until the sauce thickens slightly and coats the chicken and vegetables, about 1-2 minutes.",
+        "Serve immediately over steamed rice or noodles for a complete meal."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760820739087
+    },
+    {
+      "name": "Creamy Coconut Chicken Curry",
+      "description": "A rich and flavorful chicken curry simmered in a creamy coconut milk sauce with aromatic spices, perfect with rice.",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 35,
+      "totalTime": 55,
+      "ingredients": [
+        {
+          "item": "Boneless, skinless chicken thighs",
+          "amount": "1.5 lbs",
+          "notes": "Cut into 1-inch pieces"
+        },
+        {
+          "item": "Full-fat coconut milk",
+          "amount": "1 can (13.5 oz)"
+        },
+        {
+          "item": "Red curry paste",
+          "amount": "2-3 tablespoons",
+          "notes": "Adjust to taste for spice level"
+        },
+        {
+          "item": "Yellow onion",
+          "amount": "1 medium",
+          "notes": "Diced"
+        },
+        {
+          "item": "Garlic",
+          "amount": "3 cloves",
+          "notes": "Minced"
+        },
+        {
+          "item": "Fresh ginger",
+          "amount": "1 tablespoon",
+          "notes": "Grated or minced"
+        },
+        {
+          "item": "Diced tomatoes",
+          "amount": "1 can (14.5 oz)",
+          "notes": "Undrained"
+        },
+        {
+          "item": "Chicken broth",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Cooking oil",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Fresh cilantro",
+          "amount": "1/4 cup",
+          "notes": "Chopped, for garnish"
+        },
+        {
+          "item": "Fish sauce",
+          "amount": "1 teaspoon",
+          "notes": "Optional, for added depth of flavor"
+        }
+      ],
+      "instructions": [
+        "Heat cooking oil in a large pot or Dutch oven over medium heat. Add the diced onion and cook until softened, about 5-7 minutes.",
+        "Add the minced garlic and grated ginger, cooking for another minute until fragrant.",
+        "Stir in the red curry paste and cook for 1-2 minutes, allowing the spices to bloom.",
+        "Add the chicken pieces to the pot and cook until lightly browned on all sides, about 5-7 minutes.",
+        "Pour in the coconut milk, diced tomatoes (with their liquid), and chicken broth. Stir well to combine.",
+        "Bring the mixture to a gentle simmer, then reduce the heat to low, cover, and let it cook for 20-25 minutes, or until the chicken is tender and cooked through.",
+        "If using, stir in the fish sauce. Taste and adjust seasonings as needed, adding more salt or curry paste if desired.",
+        "Garnish with fresh chopped cilantro before serving. This curry pairs wonderfully with jasmine rice or naan bread."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760820739087
+    },
+    {
+      "name": "Lemon Herb Grilled Chicken",
+      "description": "Juicy grilled chicken marinated in a zesty lemon and herb mixture, perfect for a summer barbecue or a healthy weeknight meal.",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 15,
+      "totalTime": 65,
+      "ingredients": [
+        {
+          "item": "Boneless, skinless chicken breasts",
+          "amount": "4 (about 6 oz each)"
+        },
+        {
+          "item": "Lemon",
+          "amount": "1 large",
+          "notes": "Juiced and zested"
+        },
+        {
+          "item": "Fresh parsley",
+          "amount": "1/4 cup",
+          "notes": "Finely chopped"
+        },
+        {
+          "item": "Fresh thyme leaves",
+          "amount": "1 tablespoon",
+          "notes": "Chopped"
+        },
+        {
+          "item": "Olive oil",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Garlic",
+          "amount": "2 cloves",
+          "notes": "Minced"
+        },
+        {
+          "item": "Salt",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "1/2 teaspoon"
+        }
+      ],
+      "instructions": [
+        "Pat the chicken breasts dry with paper towels. If chicken breasts are very thick, you can pound them slightly to an even thickness for faster and more even cooking.",
+        "In a shallow dish or large Ziploc bag, combine lemon juice, lemon zest, chopped parsley, chopped thyme, olive oil, minced garlic, salt, and black pepper.",
+        "Add the chicken breasts to the marinade, ensuring they are well coated. Cover or seal the bag and refrigerate for at least 30 minutes, or up to 2 hours for best flavor.",
+        "Preheat your grill to medium-high heat. Lightly oil the grill grates to prevent sticking.",
+        "Remove chicken from the marinade, allowing any excess to drip off. Discard the remaining marinade.",
+        "Place chicken on the hot grill. Cook for 5-7 minutes per side, or until the internal temperature reaches 165°F (74°C) and chicken is no longer pink in the center.",
+        "Transfer the grilled chicken to a clean plate and let it rest for 5 minutes before slicing or serving. Resting helps keep the chicken juicy.",
+        "Serve warm with a fresh salad or grilled vegetables for a light and flavorful meal."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760820739087
+    },
+    {
+      "name": "Homestyle Chicken Noodle Soup",
+      "description": "A comforting and hearty chicken noodle soup, ideal for a chilly day or when you need a pick-me-up.",
+      "servings": 6,
+      "prepTime": 20,
+      "cookTime": 40,
+      "totalTime": 60,
+      "ingredients": [
+        {
+          "item": "Boneless, skinless chicken breast",
+          "amount": "1.5 lbs"
+        },
+        {
+          "item": "Chicken broth",
+          "amount": "8 cups (2 quarts)"
+        },
+        {
+          "item": "Egg noodles",
+          "amount": "4 oz (about 2 cups dry)"
+        },
+        {
+          "item": "Carrots",
+          "amount": "2 large",
+          "notes": "Diced"
+        },
+        {
+          "item": "Celery stalks",
+          "amount": "2",
+          "notes": "Diced"
+        },
+        {
+          "item": "Yellow onion",
+          "amount": "1 medium",
+          "notes": "Diced"
+        },
+        {
+          "item": "Garlic",
+          "amount": "2 cloves",
+          "notes": "Minced"
+        },
+        {
+          "item": "Olive oil",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Dried thyme",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Bay leaf",
+          "amount": "1"
+        },
+        {
+          "item": "Salt",
+          "amount": "1 teaspoon",
+          "notes": "Or to taste"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "1/2 teaspoon",
+          "notes": "Or to taste"
+        },
+        {
+          "item": "Fresh parsley",
+          "amount": "2 tablespoons",
+          "notes": "Chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "Heat olive oil in a large pot or Dutch oven over medium heat. Add diced carrots, celery, and onion. Cook for 8-10 minutes, stirring occasionally, until vegetables are softened.",
+        "Add minced garlic and dried thyme. Cook for 1 minute until fragrant.",
+        "Pour in the chicken broth and add the bay leaf. Bring the mixture to a boil.",
+        "Add the chicken breasts to the boiling broth. Reduce heat to a simmer, cover, and cook for 15-20 minutes, or until chicken is cooked through.",
+        "Carefully remove the chicken breasts from the pot and shred them using two forks. Set aside.",
+        "Add the egg noodles to the simmering broth. Cook according to package directions, usually 7-10 minutes, until al dente.",
+        "Return the shredded chicken to the pot. Stir in salt and black pepper to taste. Remove the bay leaf.",
+        "Ladle the soup into bowls, garnish with fresh chopped parsley, and serve warm with crusty bread."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760820739087
+    },
+    {
+      "name": "Pan-Seared Chicken Breast",
+      "description": "Achieve perfectly golden and tender chicken breasts with a simple pan-searing technique, ideal for quick meals.",
+      "servings": 2,
+      "prepTime": 10,
+      "cookTime": 10,
+      "totalTime": 20,
+      "ingredients": [
+        {
+          "item": "Boneless, skinless chicken breasts",
+          "amount": "2 (about 6-8 oz each)"
+        },
+        {
+          "item": "Olive oil",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Unsalted butter",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Salt",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "item": "Garlic powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Dried thyme",
+          "amount": "1/2 teaspoon",
+          "notes": "Optional"
+        }
+      ],
+      "instructions": [
+        "Pat chicken breasts very dry with paper towels. If they are thick, you can lightly pound them to an even 3/4-inch thickness.",
+        "Season both sides of the chicken generously with salt, black pepper, garlic powder, and dried thyme if using.",
+        "Heat olive oil in a large oven-safe skillet (cast iron works best) over medium-high heat until shimmering.",
+        "Carefully place the chicken breasts in the hot skillet. Do not overcrowd the pan. Sear for 5-7 minutes without moving, until a deep golden-brown crust forms.",
+        "Flip the chicken breasts. Add butter to the skillet, allowing it to melt. You can baste the chicken with the melted butter using a spoon if desired.",
+        "Continue cooking for another 4-6 minutes, or until the internal temperature of the chicken reaches 165°F (74°C) and it's cooked through.",
+        "Remove chicken from the skillet and transfer to a cutting board. Let it rest for 5 minutes before slicing or serving. Resting helps keep the chicken moist.",
+        "Serve sliced chicken breast with a squeeze of fresh lemon juice, alongside a simple green salad or steamed vegetables."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760820739087
+    },
+    {
+      "name": "Spicy Chicken Tacos",
+      "description": "Flavorful and easy-to-make spicy chicken tacos, perfect for a fun and quick weeknight dinner.",
+      "servings": 4,
+      "prepTime": 15,
+      "cookTime": 20,
+      "totalTime": 35,
+      "ingredients": [
+        {
+          "item": "Boneless, skinless chicken thighs",
+          "amount": "1.5 lbs",
+          "notes": "Cut into small, bite-sized pieces"
+        },
+        {
+          "item": "Olive oil",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Chili powder",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Cumin",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Smoked paprika",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Garlic powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Onion powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Cayenne pepper",
+          "amount": "1/4 teaspoon",
+          "notes": "Adjust to your spice preference"
+        },
+        {
+          "item": "Salt",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Corn tortillas",
+          "amount": "8-12"
+        },
+        {
+          "item": "Lime",
+          "amount": "1",
+          "notes": "Cut into wedges for serving"
+        },
+        {
+          "item": "Desired toppings",
+          "amount": "As needed",
+          "notes": "e.g., shredded lettuce, diced tomatoes, sour cream, salsa, cheese, avocado"
+        }
+      ],
+      "instructions": [
+        "In a medium bowl, combine chili powder, cumin, smoked paprika, garlic powder, onion powder, cayenne pepper, and salt.",
+        "Add the cut chicken pieces to the bowl and toss to coat evenly with the spice mixture.",
+        "Heat olive oil in a large skillet over medium-high heat. Add the seasoned chicken and cook for 8-10 minutes, stirring occasionally, until cooked through and slightly browned.",
+        "While the chicken cooks, warm the corn tortillas. You can do this by heating them in a dry skillet for 30 seconds per side, wrapping them in a damp paper towel and microwaving for 30-60 seconds, or wrapping them in foil and heating in the oven.",
+        "Once chicken is cooked, remove from heat.",
+        "Assemble the tacos: spoon the spicy chicken into the warmed tortillas.",
+        "Add your favorite toppings such as shredded lettuce, diced tomatoes, sour cream, salsa, or shredded cheese.",
+        "Serve immediately with lime wedges on the side for a fresh burst of flavor."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760820739087
+    },
+    {
+      "name": "मक्खन चिकन (Butter Chicken)",
+      "description": "क्रीमी टमाटर ग्रेवी में बना, हल्का मीठा और मसालेदार चिकन का व्यंजन। यह भारत में सबसे लोकप्रिय चिकन करी में से एक है।",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 40,
+      "totalTime": 60,
+      "ingredients": [
+        {
+          "item": "चिकन",
+          "amount": "बोनलेस जांघ",
+          "notes": "छोटे टुकड़ों में कटा हुआ"
+        },
+        {
+          "item": "दही",
+          "amount": "1/2 कप"
+        },
+        {
+          "item": "अदरक-लहसुन पेस्ट",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "लाल मिर्च पाउडर",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "हल्दी पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "नींबू का रस",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "मक्खन",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "तेल",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "प्याज",
+          "amount": "1 मध्यम",
+          "notes": "बारीक कटा हुआ"
+        },
+        {
+          "item": "टमाटर प्यूरी",
+          "amount": "1 कप"
+        },
+        {
+          "item": "काजू",
+          "amount": "10-12",
+          "notes": "15 मिनट के लिए गर्म पानी में भिगोकर पेस्ट बना लें"
+        },
+        {
+          "item": "गरम मसाला",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "कसूरी मेथी",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "ताज़ी क्रीम",
+          "amount": "1/4 कप"
+        },
+        {
+          "item": "धनिया पत्ती",
+          "amount": "सजाने के लिए"
+        }
+      ],
+      "instructions": [
+        "चिकन के टुकड़ों को दही, अदरक-लहसुन पेस्ट (आधा), लाल मिर्च पाउडर, हल्दी, नमक और नींबू के रस के साथ अच्छी तरह मिलाएँ। इसे कम से कम 30 मिनट के लिए मैरीनेट होने दें, अधिमानतः 2-3 घंटे के लिए।",
+        "एक भारी तले के पैन में 1 बड़ा चम्मच तेल और 1 बड़ा चम्मच मक्खन मध्यम आँच पर गरम करें। मैरीनेट किया हुआ चिकन डालकर सुनहरा होने तक और लगभग 70% पकने तक भूनें। इसे एक तरफ रख दें।",
+        "उसी पैन में, बचा हुआ मक्खन डालें। बारीक कटा हुआ प्याज डालकर सुनहरा होने तक भूनें। बचे हुए अदरक-लहसुन पेस्ट को डालकर एक मिनट के लिए भूनें।",
+        "टमाटर प्यूरी डालकर अच्छी तरह मिलाएँ। इसे मध्यम आँच पर 5-7 मिनट तक पकने दें जब तक कि तेल अलग न होने लगे।",
+        "काजू का पेस्ट और थोड़ा पानी (लगभग 1/4 कप) डालें। अच्छी तरह मिलाएँ और 3-4 मिनट तक उबालें।",
+        "भुना हुआ चिकन, गरम मसाला और कसूरी मेथी डालें। अच्छी तरह मिलाएँ, आँच धीमी करें और ढँक कर 10-12 मिनट तक पकने दें जब तक चिकन पूरी तरह पक न जाए और ग्रेवी गाढ़ी न हो जाए।",
+        "आँच बंद कर दें और ताज़ी क्रीम डालकर अच्छी तरह मिलाएँ। ग्रेवी को ज़्यादा न उबालें।",
+        "धनिया पत्ती से सजाकर गरमागरम परोसें। इसे नान, रोटी या चावल के साथ परोसना सबसे अच्छा है।"
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760821031315
+    },
+    {
+      "name": "चिकन टिक्का मसाला (Chicken Tikka Masala)",
+      "description": "यह एक ब्रिटिश-भारतीय व्यंजन है जिसमें दही और मसालों में मैरीनेट किए गए चिकन के टुकड़ों को एक स्वादिष्ट, गाढ़ी टमाटर-प्याज की ग्रेवी में पकाया जाता है।",
+      "servings": 4,
+      "prepTime": 30,
+      "cookTime": 45,
+      "totalTime": 75,
+      "ingredients": [
+        {
+          "item": "चिकन",
+          "amount": "बोनलेस जांघ या ब्रेस्ट",
+          "notes": "1 इंच के टुकड़ों में कटा हुआ"
+        },
+        {
+          "item": "मैरीनेशन के लिए दही",
+          "amount": "1/2 कप"
+        },
+        {
+          "item": "मैरीनेशन के लिए अदरक-लहसुन पेस्ट",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "मैरीनेशन के लिए लाल मिर्च पाउडर",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "मैरीनेशन के लिए हल्दी पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "मैरीनेशन के लिए धनिया पाउडर",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "मैरीनेशन के लिए जीरा पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "मैरीनेशन के लिए गरम मसाला",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "मैरीनेशन के लिए नींबू का रस",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "मैरीनेशन के लिए नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "तेल",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "प्याज",
+          "amount": "1 बड़ा",
+          "notes": "बारीक कटा हुआ"
+        },
+        {
+          "item": "अदरक-लहसुन पेस्ट",
+          "amount": "ग्रेवी के लिए"
+        },
+        {
+          "item": "टमाटर प्यूरी",
+          "amount": "1.5 कप"
+        },
+        {
+          "item": "काजू",
+          "amount": "8-10",
+          "notes": "पेस्ट बना लें"
+        },
+        {
+          "item": "गरम मसाला",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "कसूरी मेथी",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "ताज़ी क्रीम",
+          "amount": "1/4 कप"
+        },
+        {
+          "item": "पानी",
+          "amount": "1/2 कप",
+          "notes": "ज़रूरत पड़ने पर"
+        },
+        {
+          "item": "धनिया पत्ती",
+          "amount": "सजाने के लिए"
+        }
+      ],
+      "instructions": [
+        "चिकन के टुकड़ों को मैरीनेशन की सभी सामग्री के साथ एक बड़े कटोरे में मिलाएँ। अच्छी तरह मिलाएँ और कम से कम 30 मिनट के लिए या अधिमानतः 2-4 घंटे के लिए फ्रिज में मैरीनेट होने दें।",
+        "एक बड़े पैन या ग्रिल पर, मैरीनेट किए हुए चिकन के टुकड़ों को मध्यम आँच पर तब तक पकाएँ जब तक कि वे हल्के भूरे और लगभग 80% पक न जाएँ। एक तरफ रख दें।",
+        "एक अलग गहरे पैन में 1 बड़ा चम्मच तेल मध्यम आँच पर गरम करें। बारीक कटा हुआ प्याज डालकर सुनहरा भूरा होने तक भूनें।",
+        "अदरक-लहसुन पेस्ट डालकर एक मिनट के लिए भूनें जब तक कि कच्ची गंध चली न जाए।",
+        "टमाटर प्यूरी, काजू का पेस्ट और अन्य सभी ग्रेवी मसाले (गरम मसाला, कसूरी मेथी, नमक) डालें। अच्छी तरह मिलाएँ और मध्यम आँच पर 8-10 मिनट तक पकाएँ जब तक कि तेल किनारों से अलग न होने लगे।",
+        "यदि ग्रेवी बहुत गाढ़ी लग रही हो तो 1/2 कप पानी या आवश्यकतानुसार डालें। अच्छी तरह उबाल आने दें।",
+        "पका हुआ चिकन ग्रेवी में डालें और अच्छी तरह मिलाएँ। ढँक कर 10-15 मिनट तक धीमी आँच पर पकने दें, ताकि चिकन पूरी तरह से पक जाए और मसालों का स्वाद सोख ले।",
+        "आँच बंद कर दें, ताज़ी क्रीम डालकर मिलाएँ। क्रीम डालने के बाद ज़्यादा न पकाएँ।",
+        "धनिया पत्ती से सजाकर गरमागरम परोसें। यह नान, पराठा या जीरा चावल के साथ बहुत स्वादिष्ट लगता है।"
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760821031315
+    },
+    {
+      "name": "भारतीय चिकन करी (Indian Chicken Curry)",
+      "description": "एक पारंपरिक भारतीय चिकन करी जो रोज़मर्रा के भोजन के लिए उपयुक्त है, जिसे प्याज, टमाटर और सुगंधित मसालों के एक साधारण मिश्रण से बनाया जाता है।",
+      "servings": 4,
+      "prepTime": 15,
+      "cookTime": 35,
+      "totalTime": 50,
+      "ingredients": [
+        {
+          "item": "चिकन",
+          "amount": "हड्डी वाला या बोनलेस",
+          "notes": "मध्यम टुकड़ों में कटा हुआ"
+        },
+        {
+          "item": "तेल",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "प्याज",
+          "amount": "2 मध्यम",
+          "notes": "बारीक कटा हुआ"
+        },
+        {
+          "item": "अदरक-लहसुन पेस्ट",
+          "amount": "1.5 बड़ा चम्मच"
+        },
+        {
+          "item": "हरी मिर्च",
+          "amount": "2-3",
+          "notes": "बीच से कटी हुई (अपने स्वाद के अनुसार)"
+        },
+        {
+          "item": "टमाटर",
+          "amount": "2 मध्यम",
+          "notes": "बारीक कटे हुए या प्यूरी किए हुए"
+        },
+        {
+          "item": "लाल मिर्च पाउडर",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "हल्दी पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "धनिया पाउडर",
+          "amount": "1.5 छोटा चम्मच"
+        },
+        {
+          "item": "जीरा पाउडर",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "गरम मसाला",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "पानी",
+          "amount": "1/2 - 1 कप",
+          "notes": "ज़रूरत के अनुसार"
+        },
+        {
+          "item": "धनिया पत्ती",
+          "amount": "सजाने के लिए"
+        }
+      ],
+      "instructions": [
+        "एक बड़े कड़ाही या पैन में मध्यम आँच पर तेल गरम करें। कटा हुआ प्याज डालें और सुनहरा भूरा होने तक भूनें। इसमें लगभग 8-10 मिनट लगेंगे।",
+        "अदरक-लहसुन पेस्ट और हरी मिर्च डालकर 1-2 मिनट तक भूनें जब तक कि कच्ची गंध चली न जाए।",
+        "कटे हुए टमाटर या टमाटर प्यूरी डालकर अच्छी तरह मिलाएँ। नमक और सभी सूखे मसाले (लाल मिर्च पाउडर, हल्दी, धनिया पाउडर, जीरा पाउडर) डालें।",
+        "मसाले को धीमी आँच पर 5-7 मिनट तक पकाएँ, बीच-बीच में हिलाते रहें, जब तक कि तेल मसालों से अलग न होने लगे।",
+        "चिकन के टुकड़े डालें और मसाले के साथ अच्छी तरह मिलाएँ। चिकन को मध्यम आँच पर 5-7 मिनट तक भूनें जब तक कि इसका रंग बदल न जाए।",
+        "लगभग 1/2 से 1 कप पानी डालें (आप कितनी ग्रेवी चाहते हैं उसके अनुसार)। अच्छी तरह मिलाएँ, ढँक दें और धीमी आँच पर 15-20 मिनट तक पकने दें, या जब तक चिकन नरम और पूरी तरह से पक न जाए। बीच-बीच में हिलाते रहें।",
+        "गरम मसाला डालकर मिलाएँ और 2 मिनट के लिए और पकाएँ।",
+        "कटी हुई धनिया पत्ती से सजाकर गरमागरम परोसें। यह चावल, रोटी या नान के साथ बेहतरीन लगता है।"
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760821031315
+    },
+    {
+      "name": "चिकन बिरयानी (Chicken Biryani)",
+      "description": "एक सुगंधित चावल का व्यंजन जिसमें परतदार बासमती चावल को मसालों, ताज़ी जड़ी-बूटियों और कोमल चिकन के साथ 'दम' शैली में पकाया जाता है।",
+      "servings": 4,
+      "prepTime": 30,
+      "cookTime": 45,
+      "totalTime": 75,
+      "ingredients": [
+        {
+          "item": "चिकन",
+          "amount": "हड्डी वाला",
+          "notes": "मध्यम टुकड़ों में कटा हुआ"
+        },
+        {
+          "item": "बासमती चावल",
+          "amount": "2 कप",
+          "notes": "30 मिनट के लिए भिगोया हुआ"
+        },
+        {
+          "item": "दही",
+          "amount": "1/2 कप"
+        },
+        {
+          "item": "अदरक-लहसुन पेस्ट",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "लाल मिर्च पाउडर",
+          "amount": "1.5 छोटा चम्मच"
+        },
+        {
+          "item": "हल्दी पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "धनिया पाउडर",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "बिरयानी मसाला",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "नींबू का रस",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "तेल/घी",
+          "amount": "3 बड़े चम्मच"
+        },
+        {
+          "item": "प्याज",
+          "amount": "2 मध्यम",
+          "notes": "पतला कटा हुआ और सुनहरा तला हुआ (बिरिस्ता)"
+        },
+        {
+          "item": "हरी मिर्च",
+          "amount": "3-4",
+          "notes": "लंबी चीरी हुई"
+        },
+        {
+          "item": "पुदीना पत्ती",
+          "amount": "1/4 कप",
+          "notes": "कटी हुई"
+        },
+        {
+          "item": "धनिया पत्ती",
+          "amount": "1/4 कप",
+          "notes": "कटी हुई"
+        },
+        {
+          "item": "केसर के धागे",
+          "amount": "एक चुटकी",
+          "notes": "2 बड़े चम्मच गर्म दूध में भिगोए हुए"
+        },
+        {
+          "item": "गरम पानी",
+          "amount": "ज़रूरत के अनुसार"
+        }
+      ],
+      "instructions": [
+        "चिकन के टुकड़ों को दही, अदरक-लहसुन पेस्ट, लाल मिर्च पाउडर, हल्दी, धनिया पाउडर, बिरयानी मसाला, नींबू का रस और नमक के साथ एक बड़े कटोरे में मिलाएँ। इसे कम से कम 30 मिनट के लिए मैरीनेट होने दें, अधिमानतः 2-3 घंटे के लिए।",
+        "बासमती चावल को धोकर 30 मिनट के लिए भिगो दें, फिर पानी निकालकर अलग रख दें।",
+        "एक बड़े बर्तन में पानी उबालें, उसमें थोड़ा नमक डालें। भिगोए हुए चावल डालें और 70% तक पकने तक (लगभग 5-7 मिनट) पकाएँ। पानी निकालकर चावल को अलग रख दें।",
+        "एक गहरे, भारी तले के पैन में 2 बड़े चम्मच तेल/घी गरम करें। मैरीनेट किया हुआ चिकन डालें और मध्यम आँच पर 8-10 मिनट तक भूनें जब तक कि इसका रंग बदल न जाए और यह लगभग आधा पक जाए।",
+        "अब परत लगाने का समय है। पैन में चिकन के ऊपर आधे तले हुए प्याज (बिरिस्ता), हरी मिर्च, पुदीना पत्ती और धनिया पत्ती की एक परत बिछाएँ।",
+        "इसके ऊपर उबले हुए चावल की एक परत बिछाएँ। फिर बचे हुए तले हुए प्याज, हरी मिर्च, पुदीना पत्ती और धनिया पत्ती से सजाएँ। केसर वाले दूध को चावल के ऊपर समान रूप से फैलाएँ।",
+        "पैन को कसकर ढँक दें (आप ढक्कन को आटे से सील कर सकते हैं या एल्यूमीनियम फ़ॉइल का उपयोग कर सकते हैं)। आँच को धीमी करें और बिरयानी को 'दम' पर 20-25 मिनट तक पकने दें।",
+        "आँच बंद कर दें और 10 मिनट के लिए इसे ऐसे ही छोड़ दें ताकि स्वाद अच्छी तरह मिल जाए।",
+        "बिरयानी को धीरे से मिलाएँ और रायता या सलाद के साथ गरमागरम परोसें।"
+      ],
+      "difficultyLevel": "Hard",
+      "generatedAt": 1760821031315
+    },
+    {
+      "name": "तंदूरी चिकन (Tandoori Chicken)",
+      "description": "यह एक क्लासिक भारतीय व्यंजन है जिसमें चिकन को मसालेदार दही में मैरीनेट करके तंदूर या ओवन में पूर्णता के लिए भुना जाता है।",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 30,
+      "totalTime": 50,
+      "ingredients": [
+        {
+          "item": "चिकन",
+          "amount": "पूरा या बड़े टुकड़े",
+          "notes": "त्वचा सहित और गहरे कट लगे हुए"
+        },
+        {
+          "item": "दही",
+          "amount": "गाढ़ा"
+        },
+        {
+          "item": "अदरक-लहसुन पेस्ट",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "लाल मिर्च पाउडर",
+          "amount": "कश्मीरी"
+        },
+        {
+          "item": "हल्दी पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "धनिया पाउडर",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "जीरा पाउडर",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "गरम मसाला",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "कसूरी मेथी",
+          "amount": "1 छोटा चम्मच",
+          "notes": "हल्का भुना और कुचला हुआ"
+        },
+        {
+          "item": "नींबू का रस",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "तेल/घी",
+          "amount": "2 बड़े चम्मच",
+          "notes": "बेस्टिंग के लिए"
+        },
+        {
+          "item": "लाल फूड कलर",
+          "amount": "एक चुटकी",
+          "notes": "वैकल्पिक"
+        }
+      ],
+      "instructions": [
+        "चिकन के टुकड़ों को अच्छी तरह धोकर सुखा लें। गहरे कट लगाएँ ताकि मैरीनेशन अच्छी तरह से घुस जाए।",
+        "एक बड़े कटोरे में दही, अदरक-लहसुन पेस्ट, लाल मिर्च पाउडर, हल्दी, धनिया पाउडर, जीरा पाउडर, गरम मसाला, कसूरी मेथी, नींबू का रस, नमक और फूड कलर (यदि उपयोग कर रहे हैं) को अच्छी तरह मिलाएँ।",
+        "चिकन के टुकड़ों को मैरीनेशन में डालें और सुनिश्चित करें कि वे अच्छी तरह से कोट हो जाएँ, खासकर कट्स के अंदर। इसे कम से कम 4 घंटे के लिए या अधिमानतः रात भर फ्रिज में मैरीनेट होने दें।",
+        "ओवन को 200°C (400°F) पर प्रीहीट करें। एक बेकिंग ट्रे को एल्यूमीनियम फ़ॉइल से लाइन करें और उसके ऊपर एक वायर रैक रखें।",
+        "मैरीनेट किए हुए चिकन के टुकड़ों को वायर रैक पर रखें। उन्हें ओवन में 15 मिनट के लिए बेक करें।",
+        "चिकन को ओवन से निकालें, तेल/घी से ब्रश करें और पलट दें। इसे और 10-15 मिनट के लिए बेक करें, या जब तक चिकन पूरी तरह से पक न जाए और किनारों से थोड़ा चार न होने लगे।",
+        "यदि आप पैन में बना रहे हैं, तो एक भारी तले के पैन में तेल गरम करके मैरीनेट किए हुए चिकन को मध्यम आँच पर सुनहरा और पकने तक भूनें, बीच-बीच में पलटते रहें।",
+        "तंदूरी चिकन को नींबू के वेजेज, प्याज के छल्ले और पुदीना चटनी के साथ गरमागरम परोसें।"
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760821031315
+    },
+    {
+      "name": "चिली चिकन (Chilli Chicken - Dry)",
+      "description": "एक लोकप्रिय इंडो-चाइनीस व्यंजन जिसमें कुरकुरा तला हुआ चिकन मिर्च, शिमला मिर्च और सुगंधित सॉस के साथ उछाला जाता है।",
+      "servings": 3,
+      "prepTime": 20,
+      "cookTime": 25,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "चिकन",
+          "amount": "बोनलेस",
+          "notes": "1 इंच के टुकड़ों में कटा हुआ"
+        },
+        {
+          "item": "कॉर्नफ्लोर",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "मैदा",
+          "amount": "ऑल-पर्पस आटा"
+        },
+        {
+          "item": "अंडा",
+          "amount": "1"
+        },
+        {
+          "item": "अदरक-लहसुन पेस्ट",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "सोया सॉस",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "सिरका",
+          "amount": "व्हाइट"
+        },
+        {
+          "item": "नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "तेल",
+          "amount": "तलने के लिए"
+        },
+        {
+          "item": "तेल",
+          "amount": "1 बड़ा चम्मच",
+          "notes": "सब्जियां भूनने के लिए"
+        },
+        {
+          "item": "अदरक",
+          "amount": "बारीक कटा हुआ"
+        },
+        {
+          "item": "लहसुन",
+          "amount": "बारीक कटा हुआ"
+        },
+        {
+          "item": "हरी मिर्च",
+          "amount": "2-3",
+          "notes": "बारीक कटी हुई या लंबी चीरी हुई"
+        },
+        {
+          "item": "प्याज",
+          "amount": "1 छोटा",
+          "notes": "बड़े चौकोर टुकड़ों में कटा हुआ"
+        },
+        {
+          "item": "शिमला मिर्च",
+          "amount": "1/2",
+          "notes": "बड़े चौकोर टुकड़ों में कटी हुई"
+        },
+        {
+          "item": "सोया सॉस",
+          "amount": "1.5 बड़ा चम्मच"
+        },
+        {
+          "item": "चिली सॉस",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "सिरका",
+          "amount": "1/2 बड़ा चम्मच"
+        },
+        {
+          "item": "चीनी",
+          "amount": "1/2 छोटा चम्मच",
+          "notes": "वैकल्पिक"
+        },
+        {
+          "item": "स्प्रिंग प्याज",
+          "amount": "2 बड़े चम्मच",
+          "notes": "बारीक कटा हुआ, सजाने के लिए"
+        }
+      ],
+      "instructions": [
+        "चिकन के टुकड़ों को कॉर्नफ्लोर, मैदा, अंडा, 1 बड़ा चम्मच अदरक-लहसुन पेस्ट, 1 बड़ा चम्मच सोया सॉस, 1/2 छोटा चम्मच सिरका और नमक के साथ एक कटोरे में मिलाएँ। अच्छी तरह मिलाएँ और 15-20 मिनट के लिए मैरीनेट होने दें।",
+        "एक गहरे पैन या कड़ाही में तलने के लिए तेल गरम करें। तेल मध्यम गर्म होना चाहिए। मैरीनेट किए हुए चिकन के टुकड़ों को सुनहरा और कुरकुरा होने तक डीप फ्राई करें। ज़्यादा भीड़ न करें, बैचों में तलें। तले हुए चिकन को अब्ज़ॉर्बेंट पेपर पर निकाल लें।",
+        "एक अलग कड़ाही या पैन में, 1 बड़ा चम्मच तेल गरम करें। बारीक कटा हुआ अदरक, लहसुन और हरी मिर्च डालकर 30 सेकंड के लिए तेज़ आँच पर भूनें।",
+        "कटे हुए प्याज और शिमला मिर्च डालें। तेज़ आँच पर 2-3 मिनट के लिए भूनें जब तक कि सब्जियां थोड़ी नरम न हो जाएँ लेकिन अभी भी कुरकुरी रहें।",
+        "अब सॉस के लिए, सोया सॉस, चिली सॉस, सिरका और चीनी (यदि उपयोग कर रहे हैं) डालें। अच्छी तरह मिलाएँ और 1 मिनट के लिए पकाएँ।",
+        "तले हुए चिकन के टुकड़े डालें और सॉस के साथ अच्छी तरह मिलाएँ ताकि चिकन अच्छी तरह से कोट हो जाए। तेज़ आँच पर 1-2 मिनट तक भूनें।",
+        "आँच बंद कर दें और कटे हुए स्प्रिंग प्याज से सजाएँ।",
+        "चिली चिकन को स्टार्टर के रूप में या फ्राइड राइस या नूडल्स के साथ गरमागरम परोसें।"
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760821031315
+    },
+    {
+      "name": "Simple Roasted Chicken",
+      "description": "A classic, easy-to-make roasted chicken that's juicy and flavorful.",
+      "servings": 4,
+      "prepTime": 15,
+      "cookTime": 60,
+      "totalTime": 75,
+      "ingredients": [
+        {
+          "item": "Whole chicken",
+          "amount": "1 (3-4 lbs"
+        },
+        {
+          "item": "Olive oil",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Salt",
+          "amount": "1.5 teaspoons"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "0.5 teaspoon"
+        },
+        {
+          "item": "Garlic powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Onion powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Paprika",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Fresh herbs",
+          "amount": "rosemary, thyme",
+          "notes": "Optional"
+        }
+      ],
+      "instructions": [
+        "Preheat oven to 400°F (200°C).",
+        "Pat the whole chicken dry with paper towels. This helps ensure crispy skin.",
+        "In a small bowl, mix olive oil, salt, black pepper, garlic powder, onion powder, and paprika.",
+        "Rub the seasoning mixture all over the chicken, including under the skin if desired.",
+        "Place the chicken in a roasting pan or on a baking sheet.",
+        "Roast for 60-75 minutes, or until the internal temperature reaches 165°F (74°C) in the thickest part of the thigh.",
+        "Let the chicken rest for 10-15 minutes before carving to allow the juices to redistribute.",
+        "Serve hot with roasted vegetables or mashed potatoes."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760821116325
+    },
+    {
+      "name": "झटपट चिकन स्टिर-फ्राई",
+      "description": "नरम चिकन और कुरकुरी सब्ज़ियों के साथ एक जीवंत और पौष्टिक स्टिर-फ्राई, जो सप्ताह के रात के भोजन के लिए एकदम सही है।",
+      "servings": 3,
+      "prepTime": 20,
+      "cookTime": 15,
+      "totalTime": 35,
+      "ingredients": [
+        {
+          "item": "चिकन ब्रेस्ट",
+          "amount": "1 पाउंड",
+          "notes": "Cut into bite-sized pieces"
+        }
+      ],
+      "instructions": "1. चिकन ब्रेस्ट को छोटे टुकड़ों में काट लें। एक कटोरे में, चिकन को 1 बड़ा चम्मच सोया सॉस और 1 छोटा चम्मच कॉर्नस्टार्च के साथ मिलाएँ। एक तरफ रख दें।2. अपनी सब्ज़ियाँ तैयार करें: शिमला मिर्च, ब्रोकली के फूल काट लें और गाजर को पतले स्लाइस में काट लें। अदरक और लहसुन को बारीक काट लें।3. एक छोटे कटोरे में, सॉस के लिए 3 बड़े चम्मच सोया सॉस, 1 बड़ा चम्मच चावल का सिरका, 1 छोटा चम्मच कॉर्नस्टार्च, 1 छोटा चम्मच शहद (या चीनी), और एक चुटकी काली मिर्च एक साथ फेंट लें।4. एक बड़े कड़ाही या पैन में मध्यम-तेज़ आंच पर 1 बड़ा चम्मच जैतून का तेल या तिल का तेल गरम करें।5. चिकन डालें और 3-5 मिनट तक भूनें जब तक कि वह पक न जाए और हल्का भूरा न हो जाए। चिकन को पैन से निकालकर अलग रख दें।6. यदि आवश्यक हो तो पैन में 1 बड़ा चम्मच और तेल डालें। अदरक और लहसुन डालकर 30 सेकंड तक भूनें जब तक कि खुशबू न आने लगे।7. सख्त सब्ज़ियाँ (ब्रोकली, गाजर) डालें और 3-4 मिनट तक भूनें जब तक कि वे थोड़ी नरम-कुरकुरी न हो जाएँ।8. शिमला मिर्च डालें और 2-3 मिनट और भूनें।9. पके हुए चिकन को वापस पैन में डालें। ऊपर से स्टिर-फ्राई सॉस डालें।10. लगातार हिलाते हुए, 1-2 मिनट तक पकाएँ जब तक कि सॉस गाढ़ा न हो जाए और चिकन और सब्ज़ियों पर अच्छी तरह लिपट न जाए।11. तुरंत उबले हुए चावल के साथ परोसें।",
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760821116325
+    },
+    {
+      "name": "क्रीमी गार्लिक परमेसन चिकन",
+      "description": "पैन-सियर किए हुए चिकन ब्रेस्ट को रिच, क्रीमी लहसुन और परमेसन सॉस में लथपथ।",
+      "servings": 4,
+      "prepTime": 10,
+      "cookTime": 25,
+      "totalTime": 35,
+      "ingredients": [
+        {
+          "item": "चिकन ब्रेस्ट",
+          "amount": "4 (कुल लगभग 1.5 पाउंड"
+        }
+      ],
+      "instructions": "1. चिकन ब्रेस्ट को थपथपाकर सुखाएं और नमक, काली मिर्च और इतालवी मसाला से अच्छी तरह सीज़न करें।2. एक बड़े पैन में मध्यम-तेज़ आँच पर 1 बड़ा चम्मच जैतून का तेल गरम करें। चिकन को हर तरफ 5-7 मिनट तक सुनहरा भूरा होने और पकने तक सेकें। चिकन को पैन से निकालकर एक तरफ रख दें।3. आँच धीमी कर दें। पैन में 1 बड़ा चम्मच मक्खन डालें। पिघलने के बाद, कटा हुआ लहसुन डालें और खुशबू आने तक 1 मिनट के लिए भूनें।4. 1/2 कप चिकन शोरबा डालें, पैन के नीचे से चिपके हुए भूरे टुकड़ों को खुरच लें। इसे 1-2 मिनट तक धीमी आँच पर पकने दें।5. 1 कप हैवी क्रीम और 1/2 कप कद्दूकस किया हुआ परमेसन चीज़ मिलाएं। चिकना होने और चीज़ पिघलने तक फेंटें।6. सॉस को स्वाद के लिए थोड़ा और नमक और काली मिर्च के साथ सीज़न करें। यदि उपयोग कर रहे हैं, तो एक मुट्ठी ताज़ा पालक डालें और मुरझाने तक पकाएं।7. पके हुए चिकन ब्रेस्ट को वापस पैन में डालें, ऊपर से क्रीमी सॉस डालें।8. 2-3 मिनट तक धीमी आँच पर पकने दें ताकि वह अच्छी तरह गरम हो जाए।9. पास्ता, चावल या क्रस्टी ब्रेड के साथ तुरंत परोसें।",
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760821116325
+    },
+    {
+      "name": "नींबू और जड़ी-बूटी बेक किए हुए चिकन थाई",
+      "description": "ताज़े नींबू और सुगंधित जड़ी-बूटियों के साथ बेक किए हुए रसीले चिकन थाई, एक साधारण लेकिन स्वादिष्ट भोजन के लिए।",
+      "servings": 4,
+      "prepTime": 10,
+      "cookTime": 30,
+      "totalTime": 40,
+      "ingredients": [
+        {
+          "item": "हड्डी और त्वचा के साथ चिकन थाई (4-6 (लगभग 2 पाउंड))- जैतून का तेल (3 बड़े चम्मच)- नींबू (1)- ताज़ी रोज़मेरी (1 बड़ा चम्मच)- ताज़ा थाइम (1 बड़ा चम्मच)- लहसुन पाउडर (1 छोटा चम्मच)- प्याज पाउडर (0.5 छोटा चम्मच)- नमक (1 छोटा चम्मच)- काली मिर्च (0.5 छोटा चम्मच) -",
+          "amount": "4-6 (लगभग 2 पाउंड"
+        }
+      ],
+      "instructions": "1. ओवन को 400°F (200°C) पर गरम करें।2. चिकन थाई को कागज़ के तौलिये से सुखा लें। इससे त्वचा कुरकुरी हो जाती है।3. एक बड़े कटोरे में, जैतून का तेल, आधे नींबू का ज़ेस्ट (छिलका), आधे नींबू का रस, कटी हुई ताज़ी रोज़मेरी, कटा हुआ ताज़ा थाइम, लहसुन पाउडर, प्याज पाउडर, नमक और काली मिर्च मिलाएँ।4. चिकन थाई को कटोरे में डालें और जड़ी-बूटी के मिश्रण से समान रूप से लपेटने के लिए टॉस करें।5. चिकन थाई को एक बेकिंग शीट या एक उथली बेकिंग डिश में एक परत में व्यवस्थित करें। आप पैन में नींबू के स्लाइस भी डाल सकते हैं।6. 30-35 मिनट तक बेक करें, या जब तक चिकन का आंतरिक तापमान 175°F (80°C) तक न पहुँच जाए और त्वचा सुनहरी और कुरकुरी न हो जाए।7. अतिरिक्त कुरकुरापन के लिए, अंतिम 2-3 मिनट के लिए ब्रॉयल करें, जलने से बचाने के लिए सावधानी से देखें।8. परोसने से पहले कुछ मिनट के लिए आराम करने दें। भुनी हुई शतावरी या एक साधारण हरी सलाद के साथ आनंद लें।",
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760821116325
+    },
+    {
+      "name": "मसालेदार चिकन टैकोस",
+      "description": "मेक्सिकन मसालों के साथ स्वादिष्ट रेशेदार चिकन, स्वादिष्ट टैकोस बनाने के लिए एकदम सही।",
+      "servings": 4,
+      "prepTime": 15,
+      "cookTime": 25,
+      "totalTime": 40,
+      "ingredients": [
+        {
+          "item": "चिकन ब्रेस्ट",
+          "amount": "1.5 पाउंड"
+        }
+      ],
+      "instructions": "1. चिकन ब्रेस्ट को बड़े टुकड़ों में काट लें।2. एक बड़े बर्तन या डच ओवन में मध्यम आंच पर 1 बड़ा चम्मच जैतून का तेल गरम करें। कटे हुए प्याज डालकर नरम होने तक, लगभग 3-5 मिनट तक पकाएं। कटा हुआ लहसुन डालकर एक और मिनट तक, सुगंधित होने तक पकाएं।3. इसमें मिर्च पाउडर, जीरा, स्मोक्ड पेपरिका और सूखी अजवायन मिलाएं। लगातार चलाते हुए 1 मिनट तक, सुगंधित होने तक पकाएं।4. चिकन के टुकड़े बर्तन में डालें और चारों तरफ से हल्का भूरा होने तक, लगभग 5 मिनट तक भूनें।5. 1 कप चिकन शोरबा डालें। उबाल आने दें, फिर आंच धीमी कर दें, ढक दें और 15-20 मिनट तक पकाएं, या जब तक चिकन नरम न हो जाए और आसानी से रेशेदार न हो जाए।6. चिकन को बर्तन से निकाल लें और दो कांटे का उपयोग करके इसे रेशेदार कर लें। रेशेदार चिकन को सॉस के साथ वापस बर्तन में डाल दें।7. आधे नीबू का रस निचोड़ें। मिलाने के लिए हिलाएं।8. पैकेज के निर्देशों के अनुसार टॉर्टिला गरम करें। इसे मसालेदार रेशेदार चिकन और अपनी पसंदीदा टॉपिंग से भरें।9. एक मजेदार और अनुकूलित भोजन के लिए तुरंत परोसें।",
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760821116325
+    },
+    {
+      "name": "चिकन और सब्जी सींक कबाब",
+      "description": "मैरीनेट किए हुए चिकन के टुकड़े और रंगीन सब्जियां सींकों पर ग्रिल की हुई, एक स्वस्थ और स्वादिष्ट भोजन के लिए।",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 15,
+      "totalTime": 65,
+      "ingredients": [
+        {
+          "item": "चिकन ब्रेस्ट या थाई",
+          "amount": "1.5 पाउंड",
+          "notes": "Cut into 1-inch cubes"
+        }
+      ],
+      "instructions": "1. अगर लकड़ी की सींकों का उपयोग कर रहे हैं, तो उन्हें जलने से बचाने के लिए कम से कम 30 मिनट के लिए पानी में भिगो दें।2. चिकन को 1 इंच के टुकड़ों में काट लें। शिमला मिर्च, लाल प्याज और जुकिनी को भी इसी आकार के टुकड़ों में काट लें।3. एक बड़े कटोरे में, जैतून का तेल, नींबू का रस, बारीक कटा लहसुन, सूखी अजवायन, नमक और काली मिर्च को मिलाकर मैरीनेड तैयार करें।4. चिकन के टुकड़ों को मैरीनेड में डालकर अच्छी तरह मिला लें, और कम से कम 30 मिनट के लिए (या फ्रिज में 4 घंटे तक) मैरीनेट होने दें।5. ग्रिल को मध्यम-तेज आंच पर गरम करें।6. चिकन और सब्जियों को बारी-बारी से सींकों पर पिरोएं।7. ग्रिल की जाली पर हल्का तेल लगाएं। सींकों को ग्रिल पर रखें।8. 12-15 मिनट तक ग्रिल करें, बीच-बीच में पलटते रहें, जब तक चिकन पूरी तरह पक न जाए (आंतरिक तापमान 165°F/74°C) और सब्जियां नर्म-क्रिस्प हो जाएं और उन पर अच्छे ग्रिल के निशान आ जाएं।9. तुरंत क्विनोआ या ताजे सलाद के साथ परोसें।",
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760821116325
+    },
+    {
+      "name": "Gobi Manchurian (Dry)",
+      "description": "Crispy fried cauliflower florets tossed in a spicy, tangy, and sweet Indo-Chinese Manchurian sauce. A popular appetizer.",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 25,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "Cauliflower",
+          "amount": "1 medium head",
+          "notes": "cut into florets"
+        },
+        {
+          "item": "All-purpose flour",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Cornflour (cornstarch)",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "1/2 tsp"
+        },
+        {
+          "item": "Water",
+          "amount": "1/2 cup",
+          "notes": "for batter"
+        },
+        {
+          "item": "Oil",
+          "amount": "for deep frying"
+        },
+        {
+          "item": "Oil",
+          "amount": "1 tbsp",
+          "notes": "for sauce"
+        },
+        {
+          "item": "Garlic",
+          "amount": "1 tbsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 tsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Green chilies",
+          "amount": "2",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Onion",
+          "amount": "1/4 cup",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Capsicum (Bell Pepper)",
+          "amount": "1/4 cup",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "2 tbsp"
+        },
+        {
+          "item": "Red chili sauce",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Tomato ketchup",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Cornflour slurry",
+          "amount": "1 tbsp cornflour mixed with 2 tbsp water"
+        },
+        {
+          "item": "Spring onion greens",
+          "amount": "2 tbsp",
+          "notes": "chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "Blanch cauliflower florets in hot salted water for 5 minutes, then drain and pat dry completely.",
+        "In a bowl, mix all-purpose flour, cornflour, ginger-garlic paste, salt, black pepper, and water to form a smooth, thick batter.",
+        "Dip the blanched cauliflower florets into the batter, ensuring they are evenly coated.",
+        "Heat oil for deep frying in a wok or deep pan. Fry the coated cauliflower in batches until golden brown and crispy. Drain excess oil and set aside.",
+        "In another pan, heat 1 tbsp oil on medium heat. Add minced garlic, ginger, and green chilies. Sauté for 30 seconds until fragrant.",
+        "Add chopped onion and capsicum. Sauté for 2-3 minutes until slightly softened but still crunchy.",
+        "Add soy sauce, red chili sauce, tomato ketchup, vinegar, and sugar. Mix well and cook for 1 minute.",
+        "Pour in the cornflour slurry and cook until the sauce thickens slightly.",
+        "Add the fried cauliflower florets to the sauce. Toss well to coat evenly.",
+        "Garnish with chopped spring onion greens and serve hot as an appetizer."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760858634891
+    },
+    {
+      "name": "Chicken Manchurian (Gravy)",
+      "description": "Succulent pieces of fried chicken cooked in a rich, flavorful, and slightly thick Indo-Chinese gravy. Perfect with rice or noodles.",
+      "servings": 4,
+      "prepTime": 25,
+      "cookTime": 30,
+      "totalTime": 55,
+      "ingredients": [
+        {
+          "item": "Boneless chicken",
+          "amount": "500g",
+          "notes": "cut into bite-sized pieces"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "1 tbsp",
+          "notes": "for marination"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "1/2 tsp"
+        },
+        {
+          "item": "Egg",
+          "amount": "1",
+          "notes": "beaten"
+        },
+        {
+          "item": "All-purpose flour",
+          "amount": "3 tbsp"
+        },
+        {
+          "item": "Cornflour",
+          "amount": "3 tbsp"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste"
+        },
+        {
+          "item": "Oil",
+          "amount": "for deep frying"
+        },
+        {
+          "item": "Oil",
+          "amount": "2 tbsp",
+          "notes": "for gravy"
+        },
+        {
+          "item": "Garlic",
+          "amount": "1.5 tbsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 tbsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Green chilies",
+          "amount": "3",
+          "notes": "slit"
+        },
+        {
+          "item": "Onion",
+          "amount": "1/2 cup",
+          "notes": "diced"
+        },
+        {
+          "item": "Capsicum (Bell Pepper)",
+          "amount": "1/2 cup",
+          "notes": "diced"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "3 tbsp",
+          "notes": "for gravy"
+        },
+        {
+          "item": "Red chili sauce",
+          "amount": "2 tbsp"
+        },
+        {
+          "item": "Tomato ketchup",
+          "amount": "2 tbsp"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Chicken broth or water",
+          "amount": "1.5 cups"
+        },
+        {
+          "item": "Cornflour slurry",
+          "amount": "2 tbsp cornflour mixed with 4 tbsp water"
+        },
+        {
+          "item": "Spring onion greens",
+          "amount": "3 tbsp",
+          "notes": "chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "Marinate chicken with ginger-garlic paste, 1 tbsp soy sauce, black pepper, salt, beaten egg, all-purpose flour, and cornflour for at least 20 minutes.",
+        "Heat oil for deep frying in a wok. Fry the marinated chicken pieces in batches over medium heat until golden brown and cooked through. Drain and set aside.",
+        "In a large pan or wok, heat 2 tbsp oil on medium-high heat. Add minced garlic, ginger, and slit green chilies. Sauté for 1 minute until aromatic.",
+        "Add diced onion and capsicum. Sauté for 2-3 minutes until they become tender-crisp.",
+        "Pour in soy sauce, red chili sauce, tomato ketchup, vinegar, and sugar. Mix well and cook for 1-2 minutes.",
+        "Add chicken broth or water and bring it to a simmer. Check for salt and adjust if needed.",
+        "Gradually stir in the cornflour slurry, mixing constantly, until the gravy thickens to your desired consistency.",
+        "Add the fried chicken pieces to the gravy. Toss gently to coat thoroughly and heat through for 2-3 minutes.",
+        "Garnish with chopped spring onion greens. Serve hot with steamed rice or Hakka noodles."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760858634891
+    },
+    {
+      "name": "Veg Manchurian Balls (Dry)",
+      "description": "Crispy fried mixed vegetable balls tossed in a delectable spicy and tangy Manchurian sauce. A delightful vegetarian appetizer.",
+      "servings": 4,
+      "prepTime": 25,
+      "cookTime": 25,
+      "totalTime": 50,
+      "ingredients": [
+        {
+          "item": "Cabbage",
+          "amount": "1 cup",
+          "notes": "finely grated"
+        },
+        {
+          "item": "Carrot",
+          "amount": "1/2 cup",
+          "notes": "finely grated"
+        },
+        {
+          "item": "French beans",
+          "amount": "1/4 cup",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Spring onion whites",
+          "amount": "2 tbsp",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "1/2 tsp"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "1/4 tsp"
+        },
+        {
+          "item": "All-purpose flour",
+          "amount": "3 tbsp"
+        },
+        {
+          "item": "Cornflour",
+          "amount": "3 tbsp"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste"
+        },
+        {
+          "item": "Oil",
+          "amount": "for deep frying"
+        },
+        {
+          "item": "Oil",
+          "amount": "1 tbsp",
+          "notes": "for sauce"
+        },
+        {
+          "item": "Garlic",
+          "amount": "1 tbsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 tsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Green chilies",
+          "amount": "1-2",
+          "notes": "chopped"
+        },
+        {
+          "item": "Onion",
+          "amount": "1/4 cup",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Capsicum (Bell Pepper)",
+          "amount": "1/4 cup",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "2 tbsp"
+        },
+        {
+          "item": "Red chili sauce",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Tomato ketchup",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Cornflour slurry",
+          "amount": "1 tbsp cornflour + 2 tbsp water"
+        },
+        {
+          "item": "Spring onion greens",
+          "amount": "2 tbsp",
+          "notes": "chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "In a large bowl, combine grated cabbage, carrot, chopped French beans, spring onion whites, ginger-garlic paste, soy sauce, black pepper, all-purpose flour, cornflour, and salt.",
+        "Mix everything thoroughly without adding water (the vegetables will release moisture). Form small, tight balls (about 1-inch diameter).",
+        "Heat oil for deep frying in a wok. Fry the vegetable balls in batches on medium heat until golden brown and crispy. Drain and set aside.",
+        "In a separate pan or wok, heat 1 tbsp oil on medium heat. Add minced garlic, ginger, and green chilies. Sauté for 30 seconds until fragrant.",
+        "Add chopped onion and capsicum. Sauté for 2-3 minutes until they are tender-crisp.",
+        "Add soy sauce, red chili sauce, tomato ketchup, vinegar, and sugar. Mix well and cook for 1 minute.",
+        "Stir in the cornflour slurry and cook until the sauce thickens slightly.",
+        "Add the fried vegetable balls to the sauce. Toss well to coat evenly.",
+        "Garnish with chopped spring onion greens and serve hot as an appetizer."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760858634891
+    },
+    {
+      "name": "Paneer Manchurian (Gravy)",
+      "description": "Soft paneer cubes fried until golden, then simmered in a luscious, savory, and tangy Manchurian gravy. A delightful main course.",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 25,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "Paneer",
+          "amount": "250g",
+          "notes": "cut into 1-inch cubes"
+        },
+        {
+          "item": "All-purpose flour",
+          "amount": "2 tbsp"
+        },
+        {
+          "item": "Cornflour",
+          "amount": "2 tbsp"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1/2 tsp"
+        },
+        {
+          "item": "Salt",
+          "amount": "1/4 tsp"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "1/4 tsp"
+        },
+        {
+          "item": "Water",
+          "amount": "2-3 tbsp",
+          "notes": "to make a thin batter"
+        },
+        {
+          "item": "Oil",
+          "amount": "for shallow frying"
+        },
+        {
+          "item": "Oil",
+          "amount": "1.5 tbsp",
+          "notes": "for gravy"
+        },
+        {
+          "item": "Garlic",
+          "amount": "1 tbsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 tsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Green chilies",
+          "amount": "2",
+          "notes": "slit"
+        },
+        {
+          "item": "Onion",
+          "amount": "1/4 cup",
+          "notes": "diced"
+        },
+        {
+          "item": "Capsicum (Bell Pepper)",
+          "amount": "1/4 cup",
+          "notes": "diced"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "2.5 tbsp"
+        },
+        {
+          "item": "Red chili sauce",
+          "amount": "1.5 tbsp"
+        },
+        {
+          "item": "Tomato ketchup",
+          "amount": "1.5 tbsp"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Vegetable broth or water",
+          "amount": "1 cup"
+        },
+        {
+          "item": "Cornflour slurry",
+          "amount": "1.5 tbsp cornflour mixed with 3 tbsp water"
+        },
+        {
+          "item": "Spring onion greens",
+          "amount": "2 tbsp",
+          "notes": "chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "In a bowl, mix all-purpose flour, cornflour, ginger-garlic paste, salt, black pepper, and water to form a thin batter.",
+        "Dip paneer cubes into the batter, ensuring they are lightly coated.",
+        "Heat oil for shallow frying in a pan. Fry the paneer cubes until golden brown on all sides. Drain and set aside.",
+        "In a separate pan or wok, heat 1.5 tbsp oil on medium-high heat. Add minced garlic, ginger, and slit green chilies. Sauté for 1 minute.",
+        "Add diced onion and capsicum. Sauté for 2-3 minutes until they are tender-crisp.",
+        "Pour in soy sauce, red chili sauce, tomato ketchup, vinegar, and sugar. Mix well and cook for 1 minute.",
+        "Add vegetable broth or water and bring it to a simmer. Adjust salt to taste.",
+        "Gradually stir in the cornflour slurry, mixing constantly, until the gravy thickens to your desired consistency.",
+        "Add the fried paneer cubes to the gravy. Toss gently to coat thoroughly and heat through for 2-3 minutes.",
+        "Garnish with chopped spring onion greens. Serve hot with Veg Fried Rice or naan."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760858634891
+    },
+    {
+      "name": "Manchurian Fried Rice",
+      "description": "A fusion dish combining the flavors of classic fried rice with the tangy and spicy notes of Manchurian sauce, along with crispy Manchurian balls.",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 20,
+      "totalTime": 40,
+      "ingredients": [
+        {
+          "item": "Cooked Basmati or long-grain rice",
+          "amount": "3 cups",
+          "notes": "cooled"
+        },
+        {
+          "item": "Mixed grated vegetables",
+          "amount": "1/2 cup",
+          "notes": "cabbage, carrot, for Manchurian balls"
+        },
+        {
+          "item": "All-purpose flour",
+          "amount": "1.5 tbsp",
+          "notes": "for Manchurian balls"
+        },
+        {
+          "item": "Cornflour",
+          "amount": "1.5 tbsp",
+          "notes": "for Manchurian balls"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1/2 tsp",
+          "notes": "for Manchurian balls"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste",
+          "notes": "for Manchurian balls and fried rice"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "to taste",
+          "notes": "for Manchurian balls and fried rice"
+        },
+        {
+          "item": "Oil",
+          "amount": "for shallow frying",
+          "notes": "for Manchurian balls"
+        },
+        {
+          "item": "Oil",
+          "amount": "2 tbsp",
+          "notes": "for fried rice"
+        },
+        {
+          "item": "Garlic",
+          "amount": "1 tbsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 tsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Green chilies",
+          "amount": "1",
+          "notes": "chopped"
+        },
+        {
+          "item": "Spring onion whites",
+          "amount": "1/4 cup",
+          "notes": "chopped"
+        },
+        {
+          "item": "Mixed vegetables",
+          "amount": "1/2 cup",
+          "notes": "finely chopped (carrot, beans, peas)"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "2 tbsp"
+        },
+        {
+          "item": "Red chili sauce",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Tomato ketchup",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1/2 tsp"
+        },
+        {
+          "item": "Spring onion greens",
+          "amount": "2 tbsp",
+          "notes": "chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "Prepare small vegetable balls: Mix grated vegetables with flour, cornflour, ginger-garlic paste, salt, and pepper. Form small balls and shallow fry until golden. Set aside.",
+        "Heat 2 tbsp oil in a large wok or pan on high heat. Add minced garlic, ginger, and chopped green chilies. Stir-fry for 30 seconds.",
+        "Add chopped spring onion whites and mixed vegetables. Stir-fry for 2-3 minutes until vegetables are tender-crisp.",
+        "Add soy sauce, red chili sauce, tomato ketchup, vinegar, sugar, salt, and black pepper. Stir well to combine.",
+        "Add the cooked and cooled rice to the wok. Toss gently to mix everything thoroughly, ensuring the sauce coats the rice evenly. Cook for 3-4 minutes.",
+        "Gently fold in the prepared fried Manchurian balls.",
+        "Garnish with chopped spring onion greens. Serve hot as a complete meal."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760858634891
+    },
+    {
+      "name": "Chilli Manchurian (Dry)",
+      "description": "A fiery and intensely flavorful Indo-Chinese dish featuring crispy fried vegetable or chicken pieces tossed in a potent sauce with lots of chilies, garlic, and bell peppers.",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 20,
+      "totalTime": 40,
+      "ingredients": [
+        {
+          "item": "Main Component (choose one)",
+          "amount": "1 portion",
+          "notes": "Gobi (Cauliflower) florets: 1 medium head OR Boneless Chicken: 500g, cut into pieces OR Paneer: 250g, cubed"
+        },
+        {
+          "item": "All-purpose flour",
+          "amount": "1/2 cup",
+          "notes": "adjust quantities based on main component"
+        },
+        {
+          "item": "Cornflour",
+          "amount": "1/4 cup",
+          "notes": "adjust quantities based on main component"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1 tsp",
+          "notes": "for frying main component"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste",
+          "notes": "for frying main component"
+        },
+        {
+          "item": "Black pepper",
+          "amount": "to taste",
+          "notes": "for frying main component"
+        },
+        {
+          "item": "Water",
+          "amount": "as needed",
+          "notes": "for batter"
+        },
+        {
+          "item": "Oil",
+          "amount": "for deep frying"
+        },
+        {
+          "item": "Oil",
+          "amount": "1.5 tbsp",
+          "notes": "for sauce"
+        },
+        {
+          "item": "Garlic",
+          "amount": "1.5 tbsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 tbsp",
+          "notes": "minced"
+        },
+        {
+          "item": "Green chilies",
+          "amount": "4-5",
+          "notes": "slit or chopped (adjust to spice preference)"
+        },
+        {
+          "item": "Dry red chilies",
+          "amount": "3-4",
+          "notes": "broken (optional for extra heat)"
+        },
+        {
+          "item": "Onion",
+          "amount": "1/2 cup",
+          "notes": "diced"
+        },
+        {
+          "item": "Capsicum (Bell Pepper)",
+          "amount": "1/2 cup",
+          "notes": "diced"
+        },
+        {
+          "item": "Soy sauce",
+          "amount": "2.5 tbsp"
+        },
+        {
+          "item": "Red chili sauce",
+          "amount": "2 tbsp"
+        },
+        {
+          "item": "Schezwan sauce",
+          "amount": "1 tbsp",
+          "notes": "optional, for extra flavor/heat"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 tbsp"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1 tsp"
+        },
+        {
+          "item": "Cornflour slurry",
+          "amount": "1 tbsp cornflour mixed with 2 tbsp water"
+        },
+        {
+          "item": "Spring onion greens",
+          "amount": "2 tbsp",
+          "notes": "chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "Prepare and fry your main component: For Gobi/Chicken, blanch/marinate and then coat in batter (flour, cornflour, ginger-garlic paste, salt, pepper, water) and deep fry until crispy. For Paneer, lightly coat and shallow fry until golden. Set aside.",
+        "Heat 1.5 tbsp oil in a large wok or pan on high heat. Add minced garlic, ginger, green chilies, and dry red chilies (if using). Stir-fry for 1 minute until fragrant.",
+        "Add diced onion and capsicum. Stir-fry for 2-3 minutes until they are tender-crisp.",
+        "Pour in soy sauce, red chili sauce, Schezwan sauce (if using), vinegar, and sugar. Mix well and cook for 1-2 minutes.",
+        "Add the cornflour slurry and cook, stirring, until the sauce thickens slightly and coats the back of a spoon.",
+        "Add the fried Gobi/Chicken/Paneer to the sauce. Toss vigorously to ensure everything is evenly coated. Cook for another 2-3 minutes, allowing the flavors to meld.",
+        "Garnish with chopped spring onion greens. Serve hot as a spicy appetizer or side dish."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760858634891
+    },
+    {
+      "name": "Classic Crispy Chicken Lollipops",
+      "description": "Deliciously crispy and tender chicken lollipops, marinated in a flavorful spice blend and deep-fried to golden perfection. A popular appetizer.",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 15,
+      "totalTime": 35,
+      "ingredients": [
+        {
+          "item": "Chicken Lollipops",
+          "amount": "12 pieces",
+          "notes": "Ensure they are properly frenched"
+        },
+        {
+          "item": "Ginger-Garlic Paste",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Red Chili Powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Turmeric Powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Cumin Powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Garam Masala",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Soy Sauce",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Egg",
+          "amount": "1 large",
+          "notes": "Beaten"
+        },
+        {
+          "item": "All-Purpose Flour (Maida)",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Cornflour (Cornstarch)",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Salt",
+          "amount": "To taste"
+        },
+        {
+          "item": "Black Pepper Powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Oil",
+          "amount": "For deep frying"
+        }
+      ],
+      "instructions": [
+        "Wash the chicken lollipops thoroughly and pat them dry. Make small slits on the fleshy part to allow marinade to penetrate better.",
+        "In a large bowl, combine ginger-garlic paste, red chili powder, turmeric powder, cumin powder, garam masala, soy sauce, vinegar, salt, and black pepper. Mix well.",
+        "Add the chicken lollipops to the marinade. Ensure all pieces are well coated. Cover the bowl and refrigerate for at least 1-2 hours, or preferably overnight for best flavor.",
+        "After marination, add the beaten egg, all-purpose flour, and cornflour to the chicken. Mix everything thoroughly until the chicken pieces are evenly coated with a thick batter.",
+        "Heat oil for deep frying in a heavy-bottomed pan or wok over medium-high heat. The oil should be hot enough (around 175°C/350°F) but not smoking.",
+        "Carefully drop the marinated chicken lollipops into the hot oil, frying in batches to avoid overcrowding the pan. Fry for 6-8 minutes, turning occasionally, until they are golden brown and cooked through.",
+        "Remove the fried lollipops with a slotted spoon and place them on a wire rack or paper towels to drain excess oil.",
+        "Serve hot with a side of schezwan sauce, chili garlic sauce, or mint chutney for a delightful snack or appetizer."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760862949074
+    },
+    {
+      "name": "Restaurant-Style Spicy Glazed Chicken Lollipops",
+      "description": "Succulent chicken lollipops deep-fried until crisp, then tossed in a vibrant, spicy, sweet, and tangy Indo-Chinese sauce. A crowd-pleasing party appetizer.",
+      "servings": 4,
+      "prepTime": 25,
+      "cookTime": 20,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "Chicken Lollipops",
+          "amount": "12 pieces",
+          "notes": "Frenched and cleaned"
+        },
+        {
+          "item": "Ginger-Garlic Paste",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Red Chili Powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Salt",
+          "amount": "To taste"
+        },
+        {
+          "item": "Black Pepper Powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Soy Sauce",
+          "amount": "1 tablespoon",
+          "notes": "For marination"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 tablespoon",
+          "notes": "For marination"
+        },
+        {
+          "item": "Egg",
+          "amount": "1 large",
+          "notes": "Beaten"
+        },
+        {
+          "item": "All-Purpose Flour (Maida)",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Cornflour (Cornstarch)",
+          "amount": "1/4 cup",
+          "notes": "For batter"
+        },
+        {
+          "item": "Oil",
+          "amount": "For deep frying",
+          "notes": "And for sauce"
+        },
+        {
+          "item": "Garlic",
+          "amount": "1 tablespoon",
+          "notes": "Minced, for sauce"
+        },
+        {
+          "item": "Green Chilies",
+          "amount": "2",
+          "notes": "Finely chopped, adjust to taste"
+        },
+        {
+          "item": "Onion",
+          "amount": "1/4 cup",
+          "notes": "Finely chopped, for sauce"
+        },
+        {
+          "item": "Bell Pepper (any color)",
+          "amount": "1/4 cup",
+          "notes": "Finely diced, for sauce"
+        },
+        {
+          "item": "Soy Sauce",
+          "amount": "2 tablespoons",
+          "notes": "For sauce"
+        },
+        {
+          "item": "Red Chili Sauce",
+          "amount": "2 tablespoons",
+          "notes": "Or Schezwan sauce"
+        },
+        {
+          "item": "Tomato Ketchup",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Vinegar",
+          "amount": "1 teaspoon",
+          "notes": "For sauce"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Water or Chicken Broth",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Cornflour Slurry",
+          "amount": "1 tablespoon cornflour mixed with 2 tablespoons water"
+        },
+        {
+          "item": "Spring Onion Greens",
+          "amount": "2 tablespoons",
+          "notes": "Chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "Clean and pat dry the chicken lollipops. In a bowl, combine chicken with ginger-garlic paste, red chili powder, salt, black pepper, 1 tbsp soy sauce, 1 tbsp vinegar, egg, all-purpose flour, and 1/4 cup cornflour. Mix well and marinate for at least 1-2 hours in the refrigerator.",
+        "Heat oil for deep frying in a deep pan over medium-high heat. Once hot (around 175°C/350°F), carefully drop the marinated chicken lollipops in batches.",
+        "Fry the lollipops for 6-8 minutes until golden brown and cooked through. Remove and place on paper towels to drain excess oil.",
+        "For the sauce, heat 2 tablespoons of oil in a separate wok or pan over medium heat. Add minced garlic, chopped green chilies, chopped onion, and diced bell pepper. Sauté for 2-3 minutes until aromatic and vegetables are slightly softened.",
+        "Add 2 tablespoons soy sauce, red chili sauce, tomato ketchup, 1 tsp vinegar, and sugar to the wok. Mix well and cook for 1 minute.",
+        "Pour in 1/4 cup water or chicken broth and bring the sauce to a simmer. Let it cook for 2-3 minutes to allow flavors to meld.",
+        "Stir in the cornflour slurry (cornflour mixed with water) and cook, stirring continuously, until the sauce thickens to a glossy consistency.",
+        "Add the fried chicken lollipops to the wok and toss gently to coat them evenly with the spicy glaze.",
+        "Garnish with chopped spring onion greens. Serve immediately as a tantalizing appetizer with extra chili sauce on the side."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760862949074
+    },
+    {
+      "name": "क्लासिक फ्राइड चिकन लॉलीपॉप",
+      "description": "मसालों के स्वादिष्ट मिश्रण में मैरीनेट किए गए और सुनहरे कुरकुरेपन तक गहरे तले हुए रसदार चिकन लॉलीपॉप। यह भारतीय पार्टियों के लिए एक पसंदीदा ऐपेटाइज़र है।",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 25,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "चिकन लॉलीपॉप",
+          "amount": "12-15 पीस"
+        },
+        {
+          "item": "अदरक-लहसुन का पेस्ट",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "लाल मिर्च पाउडर",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "हल्दी पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "गरम मसाला",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "नींबू का रस",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "मैदा",
+          "amount": "1/2 कप"
+        },
+        {
+          "item": "कॉर्नफ्लोर",
+          "amount": "1/4 कप"
+        },
+        {
+          "item": "अंडा",
+          "amount": "1, फेंटा हुआ"
+        },
+        {
+          "item": "पानी",
+          "amount": "आवश्यकतानुसार"
+        },
+        {
+          "item": "तेल",
+          "amount": "तलने के लिए"
+        }
+      ],
+      "instructions": [
+        "चिकन लॉलीपॉप को अच्छी तरह धोकर सुखा लें। चाकू से इसमें हल्के चीरे लगा दें ताकि मसाले अंदर तक जा सकें।",
+        "एक बड़े कटोरे में चिकन लॉलीपॉप, अदरक-लहसुन का पेस्ट, लाल मिर्च पाउडर, हल्दी पाउडर, गरम मसाला, नमक और नींबू का रस डालकर अच्छी तरह मिलाएं। इसे कम से कम 30 मिनट के लिए मैरीनेट होने दें, या बेहतर परिणामों के लिए 2-3 घंटे के लिए फ्रिज में रखें।",
+        "एक दूसरे कटोरे में मैदा, कॉर्नफ्लोर और फेंटा हुआ अंडा मिलाएं। आवश्यकतानुसार थोड़ा पानी डालकर एक गाढ़ा घोल बना लें। इसमें नमक और थोड़ी काली मिर्च भी मिला सकते हैं।",
+        "मैरीनेट किए हुए चिकन लॉलीपॉप को तैयार घोल में डुबोएं, सुनिश्चित करें कि वे अच्छी तरह से कोट हो जाएं।",
+        "एक गहरी कड़ाही या पैन में मध्यम आंच पर तेल गरम करें। तेल इतना होना चाहिए कि चिकन लॉलीपॉप पूरी तरह डूब सकें।",
+        "तेल गरम होने पर, धीरे-धीरे कोट किए हुए चिकन लॉलीपॉप को तेल में डालें। एक बार में बहुत ज्यादा न डालें ताकि तेल का तापमान कम न हो।",
+        "चिकन लॉलीपॉप को सुनहरा भूरा और कुरकुरा होने तक, लगभग 10-12 मिनट तक तलें। उन्हें बीच-बीच में पलटते रहें ताकि वे हर तरफ से पक जाएं।",
+        "पके हुए चिकन लॉलीपॉप को तेल से निकालकर अतिरिक्त तेल सोखने के लिए पेपर टॉवल पर रखें।",
+        "गर्मागर्म क्रिस्पी फ्राइड चिकन लॉलीपॉप को शेज़वान चटनी या पुदीने की चटनी के साथ परोसें।"
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760863122868
+    },
+    {
+      "name": "शेज़वान चिकन लॉलीपॉप",
+      "description": "क्लासिक फ्राइड चिकन लॉलीपॉप को मसालेदार और तीखे शेज़वान सॉस में टॉस करके एक शानदार चीनी-भारतीय ऐपेटाइज़र।",
+      "servings": 4,
+      "prepTime": 25,
+      "cookTime": 20,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "चिकन लॉलीपॉप",
+          "amount": "12-15 पीस"
+        },
+        {
+          "item": "अदरक-लहसुन का पेस्ट",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "लाल मिर्च पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "मैदा",
+          "amount": "1/4 कप"
+        },
+        {
+          "item": "कॉर्नफ्लोर",
+          "amount": "1/4 कप"
+        },
+        {
+          "item": "अंडा",
+          "amount": "1, फेंटा हुआ"
+        },
+        {
+          "item": "तेल",
+          "amount": "तलने के लिए"
+        },
+        {
+          "item": "शेज़वान सॉस",
+          "amount": "4 बड़े चम्मच"
+        },
+        {
+          "item": "सोया सॉस",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "विनेगर",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "बारीक कटा लहसुन",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "बारीक कटी हरी मिर्च",
+          "amount": "1 छोटा चम्मच"
+        },
+        {
+          "item": "बारीक कटा हरा धनिया",
+          "amount": "सजाने के लिए"
+        }
+      ],
+      "instructions": [
+        "चिकन लॉलीपॉप को धोकर सुखा लें। अदरक-लहसुन पेस्ट, लाल मिर्च पाउडर और नमक लगाकर 30 मिनट के लिए मैरीनेट करें।",
+        "एक कटोरे में मैदा, कॉर्नफ्लोर और फेंटा हुआ अंडा मिलाकर गाढ़ा घोल बना लें। मैरीनेट किए हुए लॉलीपॉप को इसमें अच्छी तरह कोट करें।",
+        "मध्यम आंच पर तेल गरम करें और लॉलीपॉप को सुनहरा और कुरकुरा होने तक, लगभग 10-12 मिनट तक तल लें। अतिरिक्त तेल सोखने के लिए पेपर टॉवल पर निकाल लें।",
+        "एक अलग पैन में, 1 बड़ा चम्मच तेल गरम करें। बारीक कटा लहसुन और हरी मिर्च डालकर 30 सेकंड के लिए भूनें।",
+        "शेज़वान सॉस, सोया सॉस और विनेगर डालकर अच्छी तरह मिलाएं। एक मिनट के लिए पकाएं जब तक सॉस थोड़ा गाढ़ा न हो जाए।",
+        "तले हुए चिकन लॉलीपॉप को सॉस में डालें और अच्छी तरह टॉस करें ताकि हर पीस पर सॉस की कोटिंग हो जाए।",
+        "गर्मागर्म परोसें और बारीक कटे हरे धनिये से सजाएं। स्प्रिंग अनियन के साथ भी यह स्वादिष्ट लगता है।"
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760863122868
+    },
+    {
+      "name": "हनी चिली चिकन लॉलीपॉप",
+      "description": "क्रिस्पी तले हुए चिकन लॉलीपॉप को मीठे और मसालेदार हनी चिली सॉस में टॉस किया गया, जो स्वाद का एक बेहतरीन संतुलन प्रदान करता है।",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 25,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "चिकन लॉलीपॉप",
+          "amount": "12-15 पीस"
+        }
+      ],
+      "instructions": "1. चिकन लॉलीपॉप को धोकर सुखा लें। अदरक-लहसुन पेस्ट, नमक और काली मिर्च पाउडर लगाकर 30 मिनट के लिए मैरीनेट करें।2. मैदा और कॉर्नफ्लोर को थोड़ा पानी मिलाकर एक गाढ़ा घोल बना लें। मैरीनेट किए हुए लॉलीपॉप को इसमें अच्छी तरह कोट करें।3. मध्यम आंच पर तेल गरम करें और लॉलीपॉप को सुनहरा और कुरकुरा होने तक, लगभग 10-12 मिनट तक तल लें। अतिरिक्त तेल सोखने के लिए पेपर टॉवल पर निकाल लें।4. एक अलग पैन में, शहद, सोया सॉस, रेड चिली सॉस और विनेगर मिलाकर सॉस तैयार करें। इसे धीमी आंच पर 2-3 मिनट तक उबालें जब तक सॉस थोड़ा गाढ़ा न हो जाए।5. तले हुए चिकन लॉलीपॉप को तैयार हनी चिली सॉस में डालें और अच्छी तरह टॉस करें ताकि वे पूरी तरह कोट हो जाएं।6. गर्मागर्म परोसें, ऊपर से सफेद तिल छिड़कें। आप इसे क्रिस्पी फ्राइड नूडल्स के साथ परोस सकते हैं।",
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760863122868
+    },
+    {
+      "name": "तंदूरी चिकन लॉलीपॉप",
+      "description": "दही और सुगंधित भारतीय मसालों में मैरीनेट किए गए चिकन लॉलीपॉप, जिसे तंदूर या ओवन में बेक किया जाता है, एक स्वस्थ और स्वादिष्ट विकल्प।",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 30,
+      "totalTime": 50,
+      "ingredients": [
+        {
+          "item": "चिकन लॉलीपॉप",
+          "amount": "12-15 पीस"
+        }
+      ],
+      "instructions": "1. चिकन लॉलीपॉप को धोकर सुखा लें।2. एक बड़े कटोरे में दही, अदरक-लहसुन पेस्ट, सभी सूखे मसाले (लाल मिर्च, हल्दी, गरम मसाला, धनिया, जीरा पाउडर), नमक और नींबू का रस डालकर अच्छी तरह मिलाएं।3. इस मिश्रण में चिकन लॉलीपॉप डालकर अच्छी तरह कोट करें। इसे कम से कम 2-4 घंटे के लिए, या रात भर फ्रिज में मैरीनेट होने दें।4. ओवन को 200°C (400°F) पर प्रीहीट करें। बेकिंग ट्रे पर एल्यूमीनियम फॉयल लगाकर हल्का ग्रीस कर लें।5. मैरीनेट किए हुए चिकन लॉलीपॉप को बेकिंग ट्रे पर एक परत में फैलाएं।6. ओवन में 25-30 मिनट तक बेक करें, या जब तक चिकन पूरी तरह पक न जाए और किनारों से हल्का भूरा न हो जाए। बीच में एक बार पलटें और ऊपर से थोड़ा तेल या मक्खन ब्रश करें।7. यदि उपलब्ध हो तो, अंत में कुछ मिनट के लिए 'ग्रिल' सेटिंग पर रखें ताकि ऊपर से हल्का क्रिस्पीपन आ जाए।8. गर्मागर्म तंदूरी चिकन लॉलीपॉप को पुदीने की चटनी और प्याज के लच्छों के साथ परोसें।",
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760863122868
+    },
+    {
+      "name": "बटर गार्लिक चिकन लॉलीपॉप",
+      "description": "क्रिस्पी तले हुए चिकन लॉलीपॉप को सुगंधित मक्खन और लहसुन के सॉस में टॉस किया गया, जो एक समृद्ध और क्रीमी स्वाद प्रदान करता है।",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 25,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "चिकन लॉलीपॉप",
+          "amount": "12-15 पीस"
+        },
+        {
+          "item": "अदरक-लहसुन का पेस्ट",
+          "amount": "1 बड़ा चम्मच"
+        },
+        {
+          "item": "नमक",
+          "amount": "स्वादानुसार"
+        },
+        {
+          "item": "काली मिर्च पाउडर",
+          "amount": "1/2 छोटा चम्मच"
+        },
+        {
+          "item": "मैदा",
+          "amount": "1/4 कप"
+        },
+        {
+          "item": "कॉर्नफ्लोर",
+          "amount": "1/4 कप"
+        },
+        {
+          "item": "पानी",
+          "amount": "आवश्यकतानुसार"
+        },
+        {
+          "item": "तेल",
+          "amount": "तलने के लिए"
+        },
+        {
+          "item": "मक्खन",
+          "amount": "3 बड़े चम्मच"
+        },
+        {
+          "item": "बारीक कटा लहसुन",
+          "amount": "2 बड़े चम्मच"
+        },
+        {
+          "item": "बारीक कटी हरी मिर्च",
+          "amount": "1 छोटा चम्मच (वैकल्पिक"
+        },
+        {
+          "item": "बारीक कटा हरा धनिया",
+          "amount": "2 बड़े चम्मच"
+        }
+      ],
+      "instructions": [
+        "चिकन लॉलीपॉप को धोकर सुखा लें। अदरक-लहसुन पेस्ट, नमक और काली मिर्च पाउडर लगाकर 30 मिनट के लिए मैरीनेट करें।",
+        "मैदा और कॉर्नफ्लोर को थोड़ा पानी मिलाकर एक गाढ़ा घोल बना लें। मैरीनेट किए हुए लॉलीपॉप को इसमें अच्छी तरह कोट करें।",
+        "मध्यम आंच पर तेल गरम करें और लॉलीपॉप को सुनहरा और कुरकुरा होने तक, लगभग 10-12 मिनट तक तल लें। अतिरिक्त तेल सोखने के लिए पेपर टॉवल पर निकाल लें।",
+        "एक अलग पैन में, मध्यम आंच पर मक्खन गरम करें। मक्खन पिघलने पर बारीक कटा लहसुन और हरी मिर्च (यदि उपयोग कर रहे हैं) डालकर एक मिनट के लिए भूनें, जब तक लहसुन सुगंधित न हो जाए।",
+        "आंच धीमी कर दें और तले हुए चिकन लॉलीपॉप को मक्खन-लहसुन मिश्रण में डालें। अच्छी तरह टॉस करें ताकि हर पीस पर कोटिंग हो जाए।",
+        "बारीक कटा हरा धनिया डालें और एक बार फिर टॉस करें।",
+        "गर्मागर्म बटर गार्लिक चिकन लॉलीपॉप को तुरंत परोसें। यह आपके पसंदीदा बीयर या कॉकटेल के साथ एक बेहतरीन साइड डिश है।"
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760863122868
+    },
+    {
+      "name": "स्पाइसी चिली चिकन लॉलीपॉप",
+      "description": "तीखे मसालों और सब्जियों के साथ तैयार किए गए चिकन लॉलीपॉप, जो मसालेदार खाना पसंद करने वालों के लिए एक बेहतरीन विकल्प है।",
+      "servings": 4,
+      "prepTime": 25,
+      "cookTime": 20,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "चिकन लॉलीपॉप",
+          "amount": "12-15 पीस"
+        }
+      ],
+      "instructions": "1. चिकन लॉलीपॉप को धोकर सुखा लें। अदरक-लहसुन पेस्ट, लाल मिर्च पाउडर, नमक, मैदा, कॉर्नफ्लोर और फेंटा हुआ अंडा मिलाकर एक गाढ़ा घोल तैयार करें। लॉलीपॉप को इसमें अच्छी तरह कोट करें। 30 मिनट के लिए मैरीनेट करें।2. मध्यम आंच पर तेल गरम करें और लॉलीपॉप को सुनहरा और कुरकुरा होने तक, लगभग 10-12 मिनट तक तल लें। अतिरिक्त तेल सोखने के लिए पेपर टॉवल पर निकाल लें।3. एक अलग पैन या कड़ाही में 1 बड़ा चम्मच तेल गरम करें। बारीक कटा अदरक, लहसुन और हरी मिर्च डालकर 1 मिनट के लिए भूनें।4. कटा हुआ प्याज और शिमला मिर्च डालकर 2-3 मिनट के लिए तेज आंच पर भूनें, जब तक वे हल्के नरम न हो जाएं लेकिन उनका क्रंचीनेस बना रहे।5. सोया सॉस, चिली सॉस और टोमैटो केचप डालकर अच्छी तरह मिलाएं।6. कॉर्नफ्लोर का घोल डालें और लगातार चलाते रहें जब तक सॉस थोड़ा गाढ़ा न हो जाए।7. तले हुए चिकन लॉलीपॉप को सॉस में डालें और अच्छी तरह टॉस करें ताकि वे पूरी तरह कोट हो जाएं।8. गर्मागर्म स्पाइसी चिली चिकन लॉलीपॉप को स्प्रिंग अनियन से सजाकर तुरंत परोसें। यह फ्राइड राइस के साथ बहुत अच्छा लगता है।",
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760863122868
+    },
+    {
+      "name": "ज्वार अंबिल (खमीरीकृत ज्वार का दलिया)",
+      "description": "यह एक पारंपरिक, पौष्टिक और ताज़गी भरा खमीरीकृत ज्वार का दलिया है, जिसका आनंद अक्सर महाराष्ट्र और कर्नाटक में, खासकर गर्म मौसम में लिया जाता है। यह अपने ठंडक देने वाले गुणों और आसानी से पचने योग्य होने के लिए जाना जाता है।",
+      "servings": 2,
+      "prepTime": 10,
+      "cookTime": 15,
+      "totalTime": 25,
+      "ingredients": [
+        {
+          "item": "ज्वार का आटा",
+          "amount": "1/2 कप"
+        }
+      ],
+      "instructions": "1. एक बड़े कटोरे में, ज्वार का आटा, 1 कप पानी और 1/4 कप छाछ मिलाएं। अच्छी तरह से फेंट लें ताकि कोई गांठ न रहे और एक चिकना घोल बन जाए।2. कटोरे को ढक्कन या कपड़े से ढीला ढक दें और इसे कमरे के तापमान पर 8-12 घंटे, या रात भर के लिए खमीर उठने दें। मिश्रण में हल्की खट्टी सुगंध और कुछ बुलबुले विकसित होने चाहिए।3. खमीर उठने के बाद, खमीरीकृत ज्वार के घोल को अच्छी तरह हिलाएं। एक अलग भारी तले वाले बर्तन में, मध्यम-तेज आंच पर 2.5 कप पानी को उबाल लें। उबलते पानी में नमक डालें।4. आंच धीमी कर दें। खमीरीकृत ज्वार के घोल को धीरे-धीरे पतली धार में उबलते पानी में डालें, गांठ बनने से रोकने के लिए लगातार व्हिस्क या करछी से चलाते रहें।5. धीमी-मध्यम आंच पर लगातार चलाते रहें। मिश्रण गाढ़ा होना शुरू हो जाएगा और चमकदार हो जाएगा। लगभग 10-12 मिनट तक पकाएं, यह सुनिश्चित करते हुए कि ज्वार का आटा पूरी तरह से पक गया है। इसे दलिया जैसी स्थिरता तक पहुंचना चाहिए।6. वैकल्पिक तड़के के लिए, एक छोटे पैन में मध्यम आंच पर तेल या घी गरम करें। जीरा डालें और उन्हें चटकने दें। फिर कुचला हुआ लहसुन, कटा हुआ हरा मिर्च और कड़ी पत्ता (यदि उपयोग कर रहे हैं) डालकर एक मिनट तक खुशबू आने तक भूनें।7. गर्म तड़के को पके हुए ज्वार अंबिल पर डालें और अच्छी तरह मिलाएं।8. ज्वार अंबिल को गर्म या ठंडा परोसें। इसका आनंद सादा लिया जा सकता है, या अतिरिक्त ठंडक के लिए ताजे दही या छाछ के एक बड़े चम्मच के साथ परोसा जा सकता है। यह एक हल्का और पौष्टिक भोजन या नाश्ता है।",
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760863410810
+    }
+  ],
+  "Sahil": [
+    {
+      "name": "Classic Malai Kofta",
+      "description": "Soft paneer and potato dumplings simmered in a rich, creamy, and mildly spiced tomato-cashew gravy, a popular Indian vegetarian dish.",
+      "servings": 4,
+      "prepTime": 30,
+      "cookTime": 40,
+      "totalTime": 70,
+      "ingredients": [
+        {
+          "item": "Paneer",
+          "amount": "200 grams",
+          "notes": "crumbled"
+        },
+        {
+          "item": "Potatoes",
+          "amount": "2 medium",
+          "notes": "boiled and mashed"
+        },
+        {
+          "item": "Cornflour or Maida (all-purpose flour)",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Green chili",
+          "amount": "1",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 teaspoon",
+          "notes": "grated"
+        },
+        {
+          "item": "Cilantro",
+          "amount": "2 tablespoons",
+          "notes": "fresh, chopped"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste",
+          "notes": "for koftas"
+        },
+        {
+          "item": "Oil",
+          "amount": "for deep frying"
+        },
+        {
+          "item": "Onions",
+          "amount": "2 medium",
+          "notes": "roughly chopped"
+        },
+        {
+          "item": "Tomatoes",
+          "amount": "3 medium",
+          "notes": "roughly chopped"
+        },
+        {
+          "item": "Cashews",
+          "amount": "1/4 cup",
+          "notes": "soaked in warm water for 15 minutes"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Green chilies",
+          "amount": "1-2",
+          "notes": "slit (optional)"
+        },
+        {
+          "item": "Heavy cream",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Milk",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Kasuri Methi (dried fenugreek leaves)",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Garam Masala",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Turmeric powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Red chili powder",
+          "amount": "1 teaspoon",
+          "notes": "or to taste"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1/2 teaspoon",
+          "notes": "optional, to balance flavors"
+        },
+        {
+          "item": "Butter or oil",
+          "amount": "2 tablespoons",
+          "notes": "for gravy"
+        },
+        {
+          "item": "Bay leaf",
+          "amount": "1"
+        },
+        {
+          "item": "Cardamom pods",
+          "amount": "2-3",
+          "notes": "green"
+        },
+        {
+          "item": "Cinnamon stick",
+          "amount": "1 inch piece"
+        }
+      ],
+      "instructions": [
+        "To prepare koftas: In a bowl, combine crumbled paneer, mashed potatoes, cornflour, chopped green chili, grated ginger, chopped cilantro, and a pinch of salt. Mix well until a soft dough forms. Divide into 12-15 equal portions and gently roll into smooth balls.",
+        "Heat oil for deep frying in a heavy-bottomed pan over medium heat. Once hot, carefully slide the koftas into the oil, a few at a time. Fry until golden brown on all sides, then remove with a slotted spoon and drain excess oil on paper towels.",
+        "To prepare gravy base: In a separate pan, heat 2 tablespoons of butter or oil over medium heat. Add bay leaf, cardamom pods, and cinnamon stick and sauté for 30 seconds until fragrant.",
+        "Add roughly chopped onions and cook until translucent, about 5-7 minutes. Then add ginger-garlic paste and slit green chilies (if using) and sauté for another 2 minutes until the raw smell disappears.",
+        "Add roughly chopped tomatoes and soaked cashews. Cook for 8-10 minutes until tomatoes soften. Remove from heat and let it cool slightly. Discard whole spices, then blend the mixture into a very smooth paste using a blender, adding a little water if needed.",
+        "To cook the gravy: Return the blended paste to the same pan. Add turmeric powder, red chili powder, and salt. Cook on low to medium heat, stirring frequently, for 5-7 minutes until the gravy starts to thicken and oil separates from the sides.",
+        "Stir in milk, heavy cream, garam masala, and sugar (if using). Bring to a gentle simmer and cook for 3-5 minutes, allowing the flavors to meld. Crush kasuri methi between your palms and add to the gravy.",
+        "Just before serving, gently place the fried koftas into the simmering gravy. Heat through for 2-3 minutes. Avoid over-stirring to prevent breaking the koftas.",
+        "Garnish with fresh cilantro or a swirl of cream. Serve hot with naan, roti, or steamed basmati rice."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760819743349
+    },
+    {
+      "name": "Restaurant-Style Creamy Malai Kofta",
+      "description": "Indulge in a rich, velvety, and aromatic malai kofta, reminiscent of authentic restaurant flavors, with a focus on smooth gravy and flavorful dumplings.",
+      "servings": 4,
+      "prepTime": 35,
+      "cookTime": 45,
+      "totalTime": 80,
+      "ingredients": [
+        {
+          "item": "Paneer",
+          "amount": "250 grams",
+          "notes": "grated"
+        },
+        {
+          "item": "Potatoes",
+          "amount": "2 medium",
+          "notes": "boiled, peeled, and grated"
+        },
+        {
+          "item": "Cornflour",
+          "amount": "3 tablespoons"
+        },
+        {
+          "item": "Green chili",
+          "amount": "1",
+          "notes": "finely minced"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1/2 teaspoon",
+          "notes": "grated"
+        },
+        {
+          "item": "Cilantro",
+          "amount": "1 tablespoon",
+          "notes": "chopped"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste",
+          "notes": "for koftas"
+        },
+        {
+          "item": "Cashews",
+          "amount": "10-12 halves",
+          "notes": "for stuffing"
+        },
+        {
+          "item": "Raisins",
+          "amount": "1 tablespoon",
+          "notes": "for stuffing"
+        },
+        {
+          "item": "Oil",
+          "amount": "for deep frying"
+        },
+        {
+          "item": "Onions",
+          "amount": "1 large",
+          "notes": "sliced"
+        },
+        {
+          "item": "Tomatoes",
+          "amount": "2 large",
+          "notes": "blanched, peeled, and chopped"
+        },
+        {
+          "item": "Cashews",
+          "amount": "1/4 cup",
+          "notes": "soaked in warm water"
+        },
+        {
+          "item": "Almonds",
+          "amount": "10-12",
+          "notes": "soaked and peeled"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1.5 tablespoons"
+        },
+        {
+          "item": "Heavy cream",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Milk",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Saffron strands",
+          "amount": "a pinch",
+          "notes": "soaked in 2 tablespoons warm milk"
+        },
+        {
+          "item": "Shahi Jeera (caraway seeds)",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Green Cardamom",
+          "amount": "3-4 pods"
+        },
+        {
+          "item": "Cinnamon stick",
+          "amount": "1 inch piece"
+        },
+        {
+          "item": "Bay leaf",
+          "amount": "1"
+        },
+        {
+          "item": "Turmeric powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Kashmiri red chili powder",
+          "amount": "1 tablespoon",
+          "notes": "for color, less heat"
+        },
+        {
+          "item": "Coriander powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Garam Masala",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste",
+          "notes": "for gravy"
+        },
+        {
+          "item": "Butter",
+          "amount": "3 tablespoons"
+        }
+      ],
+      "instructions": [
+        "Prepare kofta dough: In a large bowl, combine grated paneer, grated potatoes, cornflour, minced green chili, grated ginger, chopped cilantro, and salt. Mix thoroughly to form a smooth dough.",
+        "Prepare stuffing: Roughly chop the cashews and raisins. Take a small portion of the kofta dough, flatten it, place a few cashew and raisin pieces in the center, and carefully seal to form a smooth, crack-free ball. Repeat for all dough.",
+        "Heat oil for deep frying over medium heat. Fry the shaped koftas in batches until they are golden brown and evenly cooked. Remove with a slotted spoon and place on paper towels to drain excess oil.",
+        "For the gravy paste: In a pan, add butter. Sauté sliced onions until golden brown. Add blanched, peeled, and chopped tomatoes, soaked cashews, and soaked peeled almonds. Cook for 5-7 minutes until tomatoes are soft.",
+        "Let the mixture cool, then blend it into a very fine, smooth paste using a blender. Strain the paste through a fine-mesh sieve to ensure an ultra-smooth consistency, pressing with a spoon to extract all liquid.",
+        "In the same pan, heat 1 tablespoon of butter. Add shahi jeera, green cardamom, cinnamon stick, and bay leaf. Sauté for 30 seconds until fragrant.",
+        "Add the strained gravy paste and ginger-garlic paste. Cook on low to medium heat for 10-12 minutes, stirring continuously, until the paste thickens and butter starts separating from the sides.",
+        "Stir in turmeric powder, Kashmiri red chili powder, coriander powder, and garam masala. Cook for another 2-3 minutes. Add milk, heavy cream, sugar, and salt. Bring to a gentle simmer.",
+        "Add the saffron milk, mix well, and simmer for 5 minutes, allowing the gravy to thicken and flavors to deepen. Remove from heat.",
+        "Gently place the fried koftas into the hot gravy just before serving. Garnish with a swirl of fresh cream and chopped cilantro. Serve immediately with butter naan or jeera rice."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760819743349
+    },
+    {
+      "name": "Baked Malai Kofta with Lighter Tomato Gravy",
+      "description": "A healthier take on the classic Malai Kofta, featuring gently baked paneer and potato dumplings in a vibrant, lighter tomato and yogurt-based gravy.",
+      "servings": 4,
+      "prepTime": 25,
+      "cookTime": 45,
+      "totalTime": 70,
+      "ingredients": [
+        {
+          "item": "Paneer",
+          "amount": "200 grams",
+          "notes": "crumbled"
+        },
+        {
+          "item": "Potatoes",
+          "amount": "2 medium",
+          "notes": "boiled and mashed"
+        },
+        {
+          "item": "Cornflour",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Green chili",
+          "amount": "1",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 teaspoon",
+          "notes": "grated"
+        },
+        {
+          "item": "Cilantro",
+          "amount": "2 tablespoons",
+          "notes": "fresh, chopped"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste",
+          "notes": "for koftas"
+        },
+        {
+          "item": "Oil",
+          "amount": "1 tablespoon",
+          "notes": "for brushing koftas"
+        },
+        {
+          "item": "Fresh tomatoes",
+          "amount": "4 medium",
+          "notes": "pureed"
+        },
+        {
+          "item": "Onions",
+          "amount": "1 large",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Plain yogurt",
+          "amount": "1/2 cup",
+          "notes": "whisked, full-fat preferred"
+        },
+        {
+          "item": "Milk",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Kasuri Methi (dried fenugreek leaves)",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Coriander powder",
+          "amount": "1.5 teaspoons"
+        },
+        {
+          "item": "Cumin powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Turmeric powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Red chili powder",
+          "amount": "1 teaspoon",
+          "notes": "or to taste"
+        },
+        {
+          "item": "Garam Masala",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1/2 teaspoon",
+          "notes": "optional"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste",
+          "notes": "for gravy"
+        },
+        {
+          "item": "Oil",
+          "amount": "2 tablespoons",
+          "notes": "for gravy"
+        }
+      ],
+      "instructions": [
+        "Prepare kofta dough: In a bowl, combine crumbled paneer, mashed potatoes, cornflour, chopped green chili, grated ginger, chopped cilantro, and salt. Mix thoroughly to form a smooth, pliable dough. Divide and roll into 12-15 smooth balls.",
+        "Bake the koftas: Preheat oven to 200°C (400°F). Lightly brush the kofta balls with oil and place them on a baking sheet lined with parchment paper. Bake for 20-25 minutes, flipping halfway, until golden brown and firm. Alternatively, air fry at 180°C (350°F) for 15-20 minutes.",
+        "Prepare gravy base: Heat 2 tablespoons of oil in a pan over medium heat. Add finely chopped onions and sauté until golden brown, about 7-10 minutes. Add ginger-garlic paste and cook for 1 minute until fragrant.",
+        "Stir in pureed tomatoes. Cook on medium heat for 8-10 minutes, stirring occasionally, until the tomato puree thickens and the oil starts to separate from the sides.",
+        "Add coriander powder, cumin powder, turmeric powder, and red chili powder. Mix well and cook for 2 minutes, allowing the spices to toast.",
+        "Reduce heat to low. Gradually whisk in the plain yogurt, ensuring no lumps form. Cook for 5 minutes, stirring continuously, until the gravy starts to come together and warms through. Do not let it boil vigorously after adding yogurt to prevent curdling.",
+        "Stir in milk, garam masala, salt, and sugar (if using). Bring to a gentle simmer. Crush kasuri methi between your palms and add to the gravy. Cook for another 5 minutes, allowing flavors to meld.",
+        "Gently add the baked koftas into the simmering gravy just before serving. Simmer for 2-3 minutes to warm them through. Avoid excessive stirring.",
+        "Garnish with fresh cilantro. Serve hot with whole wheat roti, paratha, or brown rice for a wholesome meal."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760819743349
+    },
+    {
+      "name": "Garlic Confit with Olive Oil",
+      "description": "Slowly cooked garlic cloves in olive oil until tender and sweet, perfect for spreading or infusing dishes.",
+      "servings": 4,
+      "prepTime": 5,
+      "cookTime": 45,
+      "totalTime": 50,
+      "ingredients": [
+        {
+          "item": "Garlic",
+          "amount": "1 head",
+          "notes": "peeled cloves"
+        },
+        {
+          "item": "Olive Oil",
+          "amount": "1 cup",
+          "notes": "enough to cover garlic"
+        },
+        {
+          "item": "Salt",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "item": "Fresh Thyme",
+          "amount": "2 sprigs",
+          "notes": "optional"
+        }
+      ],
+      "instructions": [
+        "Peel all the garlic cloves from the head. You should have about 15-20 cloves.",
+        "Place the peeled garlic cloves in a small, heavy-bottomed saucepan or an oven-safe dish.",
+        "Pour olive oil over the garlic until all cloves are completely submerged.",
+        "Add the salt and the optional fresh thyme sprigs to the oil.",
+        "Heat the oil gently over very low heat on the stovetop, or bake in an oven preheated to 250°F (120°C).",
+        "Maintain a very gentle simmer (no vigorous bubbling) for 45-60 minutes, or until the garlic is golden brown and very tender.",
+        "Remove from heat and let the confit cool completely in the oil.",
+        "Carefully transfer the garlic cloves and infused oil to a clean, airtight jar.",
+        "Serve warm on crusty bread, or use the garlic and oil in various dishes. Store in the refrigerator for up to 2 weeks."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760820194975
+    },
+    {
+      "name": "Herbed Olive Oil Bread Dip",
+      "description": "A simple yet flavorful olive oil dip enhanced with Mediterranean herbs and spices, perfect for crusty bread.",
+      "servings": 4,
+      "prepTime": 5,
+      "cookTime": 0,
+      "totalTime": 5,
+      "ingredients": [
+        {
+          "item": "Extra Virgin Olive Oil",
+          "amount": "1/2 cup",
+          "notes": "high quality"
+        },
+        {
+          "item": "Dried Oregano",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Dried Basil",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Red Pepper Flakes",
+          "amount": "1/4 teaspoon",
+          "notes": "optional, for a kick"
+        },
+        {
+          "item": "Garlic Powder",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "item": "Salt",
+          "amount": "1/4 teaspoon",
+          "notes": "or to taste"
+        },
+        {
+          "item": "Black Pepper",
+          "amount": "Pinch",
+          "notes": "freshly ground"
+        },
+        {
+          "item": "Crusty Bread",
+          "amount": "1 loaf",
+          "notes": "for serving"
+        }
+      ],
+      "instructions": [
+        "Pour the extra virgin olive oil into a small, shallow serving dish.",
+        "Add dried oregano, dried basil, red pepper flakes (if using), garlic powder, salt, and freshly ground black pepper to the olive oil.",
+        "Stir gently with a spoon to fully combine all the herbs and spices with the oil.",
+        "Allow the mixture to sit for 2-3 minutes; this helps the flavors from the dried herbs to bloom.",
+        "Taste the dip and adjust the seasonings if necessary, adding more salt or pepper as desired.",
+        "Serve immediately with slices of fresh, warm crusty bread for dipping.",
+        "This makes a wonderful appetizer or a simple, satisfying snack."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760820194975
+    },
+    {
+      "name": "Classic Balsamic Vinaigrette",
+      "description": "A versatile homemade dressing with a perfect balance of tangy balsamic vinegar and rich olive oil, ideal for salads.",
+      "servings": 4,
+      "prepTime": 5,
+      "cookTime": 0,
+      "totalTime": 5,
+      "ingredients": [
+        {
+          "item": "Extra Virgin Olive Oil",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Balsamic Vinegar",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Dijon Mustard",
+          "amount": "1 teaspoon",
+          "notes": "acts as an emulsifier"
+        },
+        {
+          "item": "Honey or Maple Syrup",
+          "amount": "1 teaspoon",
+          "notes": "optional, for sweetness"
+        },
+        {
+          "item": "Garlic",
+          "amount": "1 clove",
+          "notes": "minced, optional"
+        },
+        {
+          "item": "Salt",
+          "amount": "1/4 teaspoon",
+          "notes": "or to taste"
+        },
+        {
+          "item": "Black Pepper",
+          "amount": "Pinch",
+          "notes": "freshly ground"
+        }
+      ],
+      "instructions": [
+        "In a small mixing bowl, combine the balsamic vinegar, Dijon mustard, and honey or maple syrup (if using).",
+        "Add the minced garlic (if desired), salt, and freshly ground black pepper to the mixture.",
+        "Using a whisk, slowly drizzle in the extra virgin olive oil while continuously whisking vigorously.",
+        "Continue whisking until the dressing is well emulsified and appears slightly thickened and creamy.",
+        "Taste the vinaigrette and adjust the seasonings as needed, adding more salt, pepper, or a touch more sweetness.",
+        "Serve immediately over your favorite green salad, pasta salad, or as a marinade for vegetables.",
+        "Store any leftover vinaigrette in an airtight container in the refrigerator for up to one week. Whisk or shake well before each use as it may separate."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760820194975
+    }
+  ],
+  "Sahil Girhepunje": [
+    {
+      "name": "Garlic Herb Pan-Seared Chicken Breast",
+      "description": "A simple yet flavorful pan-seared chicken breast recipe, perfect for a quick weeknight meal.",
+      "servings": 2,
+      "prepTime": 10,
+      "cookTime": 15,
+      "totalTime": 25,
+      "ingredients": [
+        {
+          "item": "chicken breasts",
+          "amount": "2 (about 6 oz each)"
+        },
+        {
+          "item": "olive oil",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "garlic",
+          "amount": "2 cloves",
+          "notes": "minced"
+        },
+        {
+          "item": "dried oregano",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "dried thyme",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "salt",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "black pepper",
+          "amount": "1/4 teaspoon"
+        }
+      ],
+      "instructions": [
+        "Pat the chicken breasts dry with paper towels. This helps achieve a nice sear.",
+        "In a small bowl, combine minced garlic, dried oregano, dried thyme, salt, and black pepper.",
+        "Rub the seasoning mixture evenly over both sides of the chicken breasts.",
+        "Heat olive oil in a large skillet over medium-high heat until shimmering.",
+        "Carefully place the seasoned chicken breasts in the hot skillet. Sear for 5-7 minutes per side, or until golden brown and cooked through (internal temperature reaches 165°F / 74°C).",
+        "Remove chicken from the skillet and let it rest on a cutting board for 5 minutes before slicing. This helps keep the chicken juicy.",
+        "Serve immediately with a side of steamed vegetables or a fresh salad."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760893767556
+    },
+    {
+      "name": "Simple Chicken Curry",
+      "description": "A comforting and aromatic chicken curry made with common Indian spices, perfect for serving with rice or naan.",
+      "servings": 4,
+      "prepTime": 20,
+      "cookTime": 35,
+      "totalTime": 55,
+      "ingredients": [
+        {
+          "item": "chicken",
+          "amount": "1.5 lbs (about 700g)",
+          "notes": "bone-in, cut into pieces"
+        },
+        {
+          "item": "cooking oil",
+          "amount": "3 tablespoons"
+        },
+        {
+          "item": "onion",
+          "amount": "1 large",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "ginger-garlic paste",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "tomato",
+          "amount": "1 medium",
+          "notes": "finely chopped or pureed"
+        },
+        {
+          "item": "turmeric powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "red chili powder",
+          "amount": "1 teaspoon",
+          "notes": "adjust to taste"
+        },
+        {
+          "item": "coriander powder",
+          "amount": "1.5 teaspoons"
+        },
+        {
+          "item": "garam masala",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "salt",
+          "amount": "1 teaspoon",
+          "notes": "or to taste"
+        },
+        {
+          "item": "water",
+          "amount": "1 cup"
+        },
+        {
+          "item": "fresh cilantro",
+          "amount": "2 tablespoons",
+          "notes": "chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "Heat cooking oil in a large pot or deep pan over medium heat. Add chopped onion and sauté until golden brown, about 8-10 minutes.",
+        "Add ginger-garlic paste and cook for 1 minute until fragrant.",
+        "Stir in chopped tomato and cook until it softens and the oil starts to separate, about 5-7 minutes.",
+        "Add turmeric powder, red chili powder, coriander powder, and salt. Cook for 2 minutes, stirring constantly to prevent burning, adding a splash of water if needed.",
+        "Add the chicken pieces to the pot and mix well to coat them with the spice mixture. Cook for 5-7 minutes, stirring occasionally, until the chicken changes color.",
+        "Pour in 1 cup of water, bring to a simmer, then cover the pot and reduce heat to low. Let it cook for 20-25 minutes, or until chicken is tender and cooked through.",
+        "Stir in garam masala and cook for another 2 minutes.",
+        "Garnish with fresh chopped cilantro and serve hot with steamed basmati rice or warm naan bread."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760893767556
+    },
+    {
+      "name": "Lemon Herb Roasted Chicken Thighs",
+      "description": "Crispy-skinned, juicy chicken thighs infused with the bright flavors of lemon and aromatic herbs, perfect for a hearty meal.",
+      "servings": 4,
+      "prepTime": 15,
+      "cookTime": 40,
+      "totalTime": 55,
+      "ingredients": [
+        {
+          "item": "chicken thighs",
+          "amount": "4-6 (about 2 lbs / 900g)",
+          "notes": "bone-in, skin-on"
+        },
+        {
+          "item": "olive oil",
+          "amount": "3 tablespoons"
+        },
+        {
+          "item": "lemon",
+          "amount": "1",
+          "notes": "half sliced, half juiced"
+        },
+        {
+          "item": "fresh rosemary",
+          "amount": "1 tablespoon",
+          "notes": "chopped"
+        },
+        {
+          "item": "fresh thyme",
+          "amount": "1 tablespoon",
+          "notes": "chopped"
+        },
+        {
+          "item": "garlic powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "salt",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "black pepper",
+          "amount": "1/2 teaspoon"
+        }
+      ],
+      "instructions": [
+        "Preheat your oven to 400°F (200°C). Line a baking sheet with parchment paper for easier cleanup.",
+        "Pat the chicken thighs dry with paper towels. In a large bowl, combine olive oil, lemon juice, chopped rosemary, chopped thyme, garlic powder, salt, and black pepper.",
+        "Add the chicken thighs to the bowl and toss to coat them evenly with the marinade. Ensure seasoning gets under the skin if possible.",
+        "Arrange the chicken thighs skin-side up on the prepared baking sheet. Place lemon slices around and on top of the chicken.",
+        "Roast in the preheated oven for 35-40 minutes, or until the chicken skin is crispy, golden brown, and the internal temperature reaches 175°F (80°C) for thighs.",
+        "Let the chicken rest for 5 minutes before serving to retain its juices.",
+        "Serve with roasted potatoes or a fresh green salad."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760893767556
+    },
+    {
+      "name": "Quick Soy-Garlic Chicken Stir-fry",
+      "description": "A fast and flavorful stir-fry featuring tender chicken pieces coated in a savory soy-garlic sauce, perfect for a busy weeknight.",
+      "servings": 2,
+      "prepTime": 15,
+      "cookTime": 10,
+      "totalTime": 25,
+      "ingredients": [
+        {
+          "item": "chicken breast",
+          "amount": "1 lb (about 450g)",
+          "notes": "boneless, skinless, cut into 1-inch pieces or strips"
+        },
+        {
+          "item": "soy sauce",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "water",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "cornstarch",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "sesame oil",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "cooking oil",
+          "amount": "2 tablespoons",
+          "notes": "(e.g., vegetable or canola oil)"
+        },
+        {
+          "item": "garlic",
+          "amount": "3 cloves",
+          "notes": "minced"
+        },
+        {
+          "item": "ginger",
+          "amount": "1 tablespoon",
+          "notes": "freshly grated or minced"
+        },
+        {
+          "item": "salt",
+          "amount": "1/4 teaspoon"
+        },
+        {
+          "item": "black pepper",
+          "amount": "1/4 teaspoon"
+        }
+      ],
+      "instructions": [
+        "In a small bowl, whisk together soy sauce, water, cornstarch, and sesame oil. Set aside; this is your stir-fry sauce.",
+        "Pat the chicken pieces dry with paper towels. Season lightly with salt and black pepper.",
+        "Heat cooking oil in a large skillet or wok over medium-high heat. Add chicken and stir-fry for 4-5 minutes until browned and cooked through. Remove chicken from the skillet and set aside.",
+        "Add a little more oil if needed, then add minced garlic and grated ginger to the skillet. Stir-fry for 30 seconds until fragrant.",
+        "Return the cooked chicken to the skillet. Give the prepared stir-fry sauce a quick whisk (as cornstarch settles) and pour it over the chicken.",
+        "Cook, stirring constantly, for 1-2 minutes until the sauce thickens and coats the chicken.",
+        "Serve immediately over steamed rice or noodles."
+      ],
+      "difficultyLevel": "Easy",
+      "generatedAt": 1760893767556
+    },
+    {
+      "name": "Creamy Garlic Parmesan Chicken Pasta",
+      "description": "A rich and satisfying pasta dish featuring tender chicken pieces in a creamy garlic Parmesan sauce, perfect for a comforting meal.",
+      "servings": 3,
+      "prepTime": 15,
+      "cookTime": 20,
+      "totalTime": 35,
+      "ingredients": [
+        {
+          "item": "chicken breast",
+          "amount": "1.5 lbs (about 700g)",
+          "notes": "boneless, skinless, cubed"
+        },
+        {
+          "item": "pasta",
+          "amount": "8 oz (about 225g)",
+          "notes": "e.g., penne, fettuccine"
+        },
+        {
+          "item": "olive oil",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "garlic",
+          "amount": "4 cloves",
+          "notes": "minced"
+        },
+        {
+          "item": "heavy cream",
+          "amount": "1.5 cups"
+        },
+        {
+          "item": "Parmesan cheese",
+          "amount": "1/2 cup",
+          "notes": "grated, plus more for serving"
+        },
+        {
+          "item": "chicken broth",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "salt",
+          "amount": "1/2 teaspoon",
+          "notes": "or to taste"
+        },
+        {
+          "item": "black pepper",
+          "amount": "1/4 teaspoon",
+          "notes": "or to taste"
+        },
+        {
+          "item": "fresh parsley",
+          "amount": "2 tablespoons",
+          "notes": "chopped, for garnish"
+        }
+      ],
+      "instructions": [
+        "Cook pasta according to package directions until al dente. Drain, reserving about 1/2 cup of pasta water, and set aside.",
+        "While pasta is cooking, pat cubed chicken dry and season with salt and pepper.",
+        "Heat olive oil in a large skillet over medium-high heat. Add chicken and cook for 5-7 minutes, stirring occasionally, until browned and cooked through. Remove chicken from the skillet and set aside.",
+        "Reduce heat to medium. Add minced garlic to the skillet and sauté for 1 minute until fragrant.",
+        "Pour in heavy cream and chicken broth. Bring to a gentle simmer, then reduce heat to low and stir in grated Parmesan cheese until melted and smooth. Season the sauce with salt and pepper.",
+        "Add the cooked pasta and cooked chicken back to the skillet. Toss everything together to coat evenly with the creamy sauce. If the sauce is too thick, add a splash of reserved pasta water.",
+        "Serve hot, garnished with fresh chopped parsley and extra grated Parmesan cheese."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760893767556
+    },
+    {
+      "name": "Spicy Grilled Chicken Skewers",
+      "description": "Tender cubes of chicken marinated in a vibrant, spicy yogurt blend and grilled to perfection, offering a smoky and flavorful experience.",
+      "servings": 3,
+      "prepTime": 20,
+      "cookTime": 15,
+      "totalTime": 35,
+      "ingredients": [
+        {
+          "item": "chicken thighs",
+          "amount": "1.5 lbs (about 700g)",
+          "notes": "boneless, skinless, cut into 1-inch cubes"
+        },
+        {
+          "item": "plain yogurt",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "lemon juice",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "ginger-garlic paste",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "red chili powder",
+          "amount": "1 teaspoon",
+          "notes": "adjust to desired spice level"
+        },
+        {
+          "item": "cumin powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "coriander powder",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "garam masala",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "salt",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "cooking oil",
+          "amount": "1 tablespoon",
+          "notes": "plus extra for brushing grill"
+        },
+        {
+          "item": "wooden or metal skewers",
+          "amount": "8-10",
+          "notes": "if using wooden, soak in water for 30 minutes"
+        }
+      ],
+      "instructions": [
+        "In a large bowl, combine yogurt, lemon juice, ginger-garlic paste, red chili powder, cumin powder, coriander powder, garam masala, salt, and 1 tablespoon of cooking oil. Mix well to form the marinade.",
+        "Add the cubed chicken to the marinade, ensuring all pieces are well coated. Cover the bowl and refrigerate for at least 1 hour, or preferably 4 hours, for best flavor.",
+        "If using wooden skewers, soak them in water for at least 30 minutes to prevent burning.",
+        "Preheat your grill to medium-high heat (about 375-400°F / 190-200°C). Lightly oil the grill grates.",
+        "Thread the marinated chicken cubes onto the skewers, leaving a small space between each piece.",
+        "Place the skewers on the preheated grill. Cook for 12-15 minutes, turning every 3-4 minutes, until the chicken is thoroughly cooked through and has nice char marks. Ensure the internal temperature reaches 165°F (74°C).",
+        "Remove skewers from the grill and let them rest for a few minutes.",
+        "Serve hot with a squeeze of fresh lemon juice and a side of mint chutney or salad."
+      ],
+      "difficultyLevel": "Medium",
+      "generatedAt": 1760893767556
+    }
+  ]
+}

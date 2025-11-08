@@ -1,0 +1,300 @@
+/* Food-inspired gradient text utility */
+.text-gradient-food {
+  background: linear-gradient(90deg, #fbbf24 0%, #fb7185 50%, #4ade80 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+/* Use @import to avoid "Unknown at rule" errors in editors/linters that don't recognize @tailwind */
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Light theme background */
+body:not(.dark) {
+  background:
+    /* Layer 1: soft blue-pink-lime gradient */
+    linear-gradient(120deg, #e0e7ff 0%, #f0f9ff 40%, #fce7f3 70%, #dcfce7 100%) fixed,
+    /* Layer 2: faint food icons pattern */
+    url('data:image/svg+xml;utf8,<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="10" y="40" font-size="32">🍅</text><text x="60" y="100" font-size="32">🥦</text><text x="80" y="30" font-size="28">🥕</text><text x="30" y="90" font-size="28">🍋</text></svg>') repeat fixed,
+    /* Layer 3: radial highlight for depth */
+    radial-gradient(ellipse at 60% 0%, #fffbe6cc 0%, #fff0 70%);
+  background-size:
+    cover,
+    320px 320px,
+    cover;
+  background-blend-mode: lighten, normal, normal;
+}
+
+/* Dark theme background */
+body.dark {
+  background:
+    /* Layer 1: rich gradient base */
+    linear-gradient(135deg, 
+      hsl(230 15% 8%) 0%,
+      hsl(260 15% 12%) 25%,
+      hsl(290 15% 15%) 50%,
+      hsl(320 15% 12%) 75%,
+      hsl(350 15% 10%) 100%
+    ) fixed,
+    /* Layer 2: subtle accent glow */
+    radial-gradient(
+      circle at top right,
+      hsla(320, 90%, 60%, 0.15),
+      hsla(320, 90%, 60%, 0) 50%
+    ) fixed,
+    /* Layer 3: ethereal highlights */
+    radial-gradient(
+      circle at 30% 80%,
+      hsla(200, 100%, 60%, 0.1),
+      hsla(200, 100%, 60%, 0) 40%
+    ) fixed;
+  background-size: 200% 200%, 100% 100%, 100% 100%;
+  background-blend-mode: normal, screen, screen;
+  animation: gradientMove 15s ease infinite;
+}
+
+/* Locale-specific font stacks: applied when <html data-locale="xx"> is present */
+html[data-locale='hi'] body,
+html[data-locale='mr'] body {
+  font-family: 'Noto Sans Devanagari', 'Noto Sans', Arial, sans-serif;
+}
+
+html[data-locale='bn'] body {
+  font-family: 'Noto Sans Bengali', 'Noto Sans', Arial, sans-serif;
+}
+
+html[data-locale='ta'] body {
+  font-family: 'Noto Sans Tamil', 'Noto Sans', Arial, sans-serif;
+}
+
+html[data-locale='te'] body {
+  font-family: 'Noto Sans Telugu', 'Noto Sans', Arial, sans-serif;
+}
+
+/* Headline override: use the appropriate regional sans/serif for headings when locale uses non-Latin scripts */
+html[data-locale='hi'] .font-headline,
+html[data-locale='mr'] .font-headline {
+  font-family: 'Noto Sans Devanagari', Cinzel, serif;
+}
+html[data-locale='bn'] .font-headline {
+  font-family: 'Noto Sans Bengali', Cinzel, serif;
+}
+html[data-locale='ta'] .font-headline {
+  font-family: 'Noto Sans Tamil', Cinzel, serif;
+}
+html[data-locale='te'] .font-headline {
+  font-family: 'Noto Sans Telugu', Cinzel, serif;
+}
+html[data-locale='kn'] .font-headline {
+  font-family: 'Noto Sans Kannada', Cinzel, serif;
+}
+html[data-locale='ml'] .font-headline {
+  font-family: 'Noto Sans Malayalam', Cinzel, serif;
+}
+html[data-locale='gu'] .font-headline {
+  font-family: 'Noto Sans Gujarati', Cinzel, serif;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* White */
+    --foreground: 220 15% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+    --primary: 215 90% 45%; /* Tesco blue */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 98%;
+    --secondary-foreground: 220 15% 15%;
+    --muted: 210 40% 98%;
+    --muted-foreground: 220 15% 40%;
+    --accent: 215 90% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 40% 90%;
+    --input: 210 40% 90%;
+    --ring: 215 90% 45%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 230 15% 8%; /* deep rich charcoal */
+    --foreground: 210 40% 98%;
+    --card: 230 15% 12%;
+    --card-foreground: 210 40% 98%;
+    --popover: 230 15% 10%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 14 100% 60%; /* glowing orange */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 200 100% 60%; /* electric cyan */
+    --secondary-foreground: 210 40% 98%;
+    --muted: 230 15% 18%;
+    --muted-foreground: 210 40% 75%;
+    --accent: 320 90% 60%; /* vivid magenta */
+    --accent-foreground: 210 40% 98%;
+    --destructive: 350 90% 60%; /* bright red */
+    --destructive-foreground: 210 40% 98%;
+    --border: 230 15% 25%;
+    --input: 230 15% 20%;
+    --ring: 14 100% 60%;
+    --chart-1: 14 100% 60%;
+    --chart-2: 200 100% 60%;
+    --chart-3: 40 95% 65%;
+    --chart-4: 280 90% 65%;
+    --chart-5: 320 85% 60%;
+    
+    /* Rich gradients for dark mode */
+    --gradient-1: linear-gradient(135deg, hsl(14 100% 60%), hsl(350 90% 60%));
+    --gradient-2: linear-gradient(135deg, hsl(200 100% 60%), hsl(320 90% 60%));
+    --gradient-3: linear-gradient(135deg, hsl(280 90% 65%), hsl(40 95% 65%));
+    
+    /* Glow effects */
+    --glow-primary: 0 0 20px hsla(14, 100%, 60%, 0.35);
+    --glow-secondary: 0 0 20px hsla(200, 100%, 60%, 0.35);
+    --glow-accent: 0 0 20px hsla(320, 90%, 60%, 0.35);
+  }
+}
+
+/* Interactive hover utility for lively feedback */
+.interactive-hover {
+  transition: all 250ms cubic-bezier(.2,.9,.3,1);
+  cursor: pointer;
+  position: relative;
+}
+.interactive-hover:hover {
+  transform: translateY(-4px) scale(1.02);
+  filter: brightness(1.05) contrast(1.05);
+}
+.dark .interactive-hover:hover {
+  box-shadow: var(--glow-primary);
+}
+.dark .interactive-hover.secondary:hover {
+  box-shadow: var(--glow-secondary);
+}
+.dark .interactive-hover.accent:hover {
+  box-shadow: var(--glow-accent);
+}
+
+/* Ensure buttons and clickable cards get pointer cursor and hover styles */
+button, a, .card, .SelectTrigger {
+  cursor: pointer;
+}
+
+/* Additional theme helpers */
+:root {
+  --accent-hex: #f97316; /* default orange */
+}
+
+/* Accent utility classes that use the accent hex variable */
+.accent-bg { background-color: var(--accent-hex); }
+.accent-text { color: var(--accent-hex); }
+
+/* Fade-in animation utility */
+.animate-fade-in { animation: fadeIn 400ms ease both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    color: hsl(var(--foreground));
+  }
+}
+
+.waveform-bar {
+  animation: waveform 1.2s ease-in-out infinite;
+}
+
+@keyframes waveform {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1); }
+}
+
+/* Hide Next DevTools toggle/overlay (development only element) */
+#next-devtools,
+.next-devtools,
+[data-next-devtools],
+[data-nextjs-devtools],
+[id^="next-devtools"],
+[class*="next-devtools"] {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Floating eco-friendly decorative leaves (low-contrast, blurred, animated) */
+.floating-leaves {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+.floating-leaves::before,
+.floating-leaves::after {
+  content: '';
+  position: absolute;
+  width: 60vmax;
+  height: 60vmax;
+  left: -10vmax;
+  top: -20vmax;
+  background: radial-gradient(circle at 30% 30%, rgba(72,187,120,0.08), rgba(72,187,120,0) 35%), radial-gradient(circle at 70% 70%, rgba(250,214,165,0.06), rgba(250,214,165,0) 35%);
+  filter: blur(70px) saturate(1.05);
+  transform: translate3d(0,0,0);
+  animation: slowDrift 24s linear infinite;
+  mix-blend-mode: screen;
+  z-index: -1;
+}
+.floating-leaves::after {
+  left: auto;
+  right: -8vmax;
+  top: -10vmax;
+  width: 50vmax;
+  height: 50vmax;
+  animation-duration: 28s;
+  opacity: 0.95;
+}
+
+/* Individual leaf SVG sprites (repeated, very subtle) */
+.floating-leaves .leaf {
+  position: absolute;
+  width: 120px;
+  height: 80px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 40'><g fill='%2384cc73' fill-opacity='0.18'><path d='M2 20 C18 2 46 2 62 20 C46 36 18 36 2 20 Z'/></g></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+  filter: blur(6px);
+  opacity: 0.9;
+  transform-origin: center;
+  mix-blend-mode: screen;
+}
+.floating-leaves .leaf--1 { left: 6%; top: 20%; animation: leafFloat 12s ease-in-out infinite; }
+.floating-leaves .leaf--2 { left: 24%; top: 40%; width: 160px; height: 110px; animation: leafFloat 16s ease-in-out infinite reverse; opacity: 0.75; }
+.floating-leaves .leaf--3 { left: 60%; top: 10%; animation: leafFloat 20s ease-in-out infinite; transform: rotate(12deg); opacity: 0.6; }
+.floating-leaves .leaf--4 { left: 80%; top: 50%; width: 140px; height: 90px; animation: leafFloat 18s ease-in-out infinite reverse; opacity: 0.55; }
+
+@keyframes slowDrift {
+  0% { transform: translate3d(0,0,0) rotate(0deg); }
+  50% { transform: translate3d(4vmax,2vmax,0) rotate(6deg); }
+  100% { transform: translate3d(0,0,0) rotate(0deg); }
+}
+
+@keyframes leafFloat {
+  0% { transform: translateY(0) rotate(0deg) scale(1); }
+  25% { transform: translateY(-6px) rotate(-6deg) scale(1.02); }
+  50% { transform: translateY(8px) rotate(4deg) scale(0.98); }
+  75% { transform: translateY(-3px) rotate(-2deg) scale(1.01); }
+  100% { transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .floating-leaves::before, .floating-leaves::after, .floating-leaves .leaf { animation: none !important; }
+}
+

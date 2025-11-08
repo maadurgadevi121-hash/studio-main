@@ -1,0 +1,88 @@
+# WhisperChef: AI-Powered Recipe Generator – Research Paper
+
+## Abstract
+WhisperChef is a modern web application that leverages AI to generate recipes from user-provided ingredients using text, voice, and image inputs. Built with Next.js, TypeScript, and Google's Gemini AI via Genkit, the project aims to make cooking more accessible, especially for users in regional Indian languages. This paper documents the architecture, development process, encountered challenges, and solutions implemented throughout the project.
+
+## Introduction
+The motivation behind WhisperChef was to create an intuitive, multilingual recipe generator that could accept ingredients in various formats and provide personalized, regionally relevant recipes. The project emphasizes accessibility, internationalization, and a seamless user experience.
+
+## System Architecture
+- **Frontend:** Next.js 14, React, TypeScript, Tailwind CSS, Radix UI
+- **AI Layer:** Genkit framework with Google Gemini API
+- **Data Flow:**
+  - User input via text, voice, or image
+  - Server actions trigger AI flows
+  - Recipes and history cached locally and in file-backed storage
+- **Internationalization:** Locale files for Indian languages, dynamic font and translation switching
+
+## Key Features
+- Multi-modal ingredient input (text, voice, image)
+- AI-powered recipe generation
+- Quick client-side suggestions for instant feedback
+- Recipe history and saved recipes
+- Account/settings sheet with theme toggle and profile info
+- Dark/light mode support
+
+## Development Process
+### Initial Setup
+- Node.js 18+, Next.js app router
+- Genkit AI server for Gemini integration
+- Tailwind and Radix UI for modern, accessible components
+
+### Component Design
+- Modular UI components for input, recipe display, and layout
+- Reusable hooks for translation and toast notifications
+
+### AI Flows
+- Zod schemas for input/output validation
+- Caching for performance and cost efficiency
+- Modular flows for text, image, and voice processing
+
+### Internationalization
+- Locale JSON files for supported languages
+- Dynamic font loading and translation switching
+
+## Challenges & Solutions
+### 1. Multi-modal Input Integration
+**Problem:** Handling text, voice, and image inputs with consistent UX and reliable AI extraction.
+**Solution:** Modular input components and unified server actions. Used Genkit flows for each input type.
+
+### 2. AI API Rate Limits & Cost
+**Problem:** Gemini API rate limits and cost for frequent requests.
+**Solution:** Implemented local caching and fallback dictionaries for common ingredients.
+
+### 3. Internationalization & Font Support
+**Problem:** Ensuring correct fonts and translations for Indian languages without hydration mismatches.
+**Solution:** Used cookies and localStorage for locale persistence, dynamic font injection in layout.
+
+### 4. State Management & Persistence
+**Problem:** Keeping history and saved recipes consistent across sessions and devices.
+**Solution:** File-backed storage for APIs, localStorage for client-side caching, and user-based keys.
+
+### 5. UI Accessibility & Responsiveness
+**Problem:** Making the app accessible and responsive for all users.
+**Solution:** Used Radix UI primitives, Tailwind CSS, and tested across devices.
+
+### 6. Error Handling & Debugging
+**Problem:** Handling build errors, JSON formatting issues, and API failures.
+**Solution:** Added robust error handling, clear toast notifications, and fixed JSON formatting in locale files.
+
+## Lessons Learned
+- Modular architecture and clear separation of concerns are critical for maintainability.
+- Caching and fallback logic are essential when using paid or rate-limited APIs.
+- Internationalization requires careful planning for fonts, translations, and UI logic.
+- Accessibility and responsive design should be prioritized from the start.
+
+## Future Work
+- Add server-side TTS for consistent audio instructions
+- Expand settings/profile features (edit profile, notification preferences)
+- Add more regional languages and improve translation quality
+- Implement cloud-based persistence for cross-device history/saved recipes
+- Add e2e tests and CI/CD pipeline
+
+## Conclusion
+WhisperChef demonstrates how modern web technologies and AI can be combined to create a powerful, accessible, and multilingual cooking assistant. The project’s modular design, robust error handling, and focus on user experience provide a strong foundation for future enhancements.
+
+---
+
+*This research paper documents the full development journey, technical decisions, and challenges faced in building WhisperChef. For source code and further documentation, see the project repository.*

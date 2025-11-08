@@ -1,0 +1,408 @@
+{
+  "sahil": [
+    {
+      "name": "Paneer Bhurji with Bell Peppers",
+      "description": "A quick and flavorful Indian scramble made with crumbled paneer, sautéed bell peppers, and onions, perfect for a light meal.",
+      "instructions": "1. Finely chop onions and bell peppers. Crumble the paneer.2. Heat a little oil in a pan. Add the chopped onions and sauté until translucent.3. Add the chopped bell peppers and cook for 3-5 minutes until they are slightly tender-crisp.4. Add crumbled paneer and a pinch of salt. Mix well and cook for another 2-3 minutes, ensuring all ingredients are heated through.5. Serve hot, optionally garnished with a side of fresh lettuce leaves.",
+      "ingredients": [
+        "Paneer",
+        "Bell Peppers",
+        "Onions",
+        "Lettuce (optional, for serving)"
+      ],
+      "savedAt": 1760686363933
+    },
+    {
+      "name": "Fresh Paneer and Veggie Salad",
+      "description": "A refreshing and healthy salad featuring cubes of paneer, crisp bell peppers, and fresh lettuce, tossed with a light dressing.",
+      "instructions": "1. Wash and chop the lettuce into bite-sized pieces. Dice the bell peppers and onions into small, uniform pieces. Cut the paneer into small cubes.2. In a large mixing bowl, combine the chopped lettuce, diced bell peppers, diced onions, and paneer cubes.3. For a simple dressing, you can use a squeeze of lemon juice, a drizzle of olive oil (if available), and a pinch of salt and pepper (if available).4. Pour the dressing over the salad ingredients and toss gently to combine everything thoroughly.5. Serve immediately as a light lunch or side dish.",
+      "ingredients": [
+        "Paneer",
+        "Bell Peppers",
+        "Onions",
+        "Lettuce"
+      ],
+      "savedAt": 1760686365576
+    },
+    {
+      "name": "Paneer & Bell Pepper Lettuce Wraps",
+      "description": "Savory sautéed paneer and colorful bell peppers, seasoned and served in crisp lettuce cups for a light, customizable, and flavorful meal.",
+      "instructions": "1. Slice the paneer, bell peppers, and onions into thin strips.2. Heat a pan over medium heat with a little oil (if available). Add the onion strips and sauté for 3-4 minutes until softened.3. Add the bell pepper strips to the pan and continue to cook for another 4-5 minutes until they are tender-crisp.4. Add the paneer strips to the pan. Cook for 2-3 minutes, stirring occasionally, until the paneer is lightly browned. Season with a pinch of salt.5. Carefully separate the lettuce leaves to form individual cups.6. Spoon the hot paneer and bell pepper mixture into each lettuce cup.7. Serve the wraps immediately, allowing guests to assemble their own.",
+      "ingredients": [
+        "Paneer",
+        "Bell Peppers",
+        "Onions",
+        "Lettuce"
+      ],
+      "savedAt": 1760686366973
+    },
+    {
+      "name": "स्पाइसी चिली चिकन लॉलीपॉप",
+      "description": "तीखे मसालों और सब्जियों के साथ तैयार किए गए चिकन लॉलीपॉप, जो मसालेदार खाना पसंद करने वालों के लिए एक बेहतरीन विकल्प है।",
+      "servings": 4,
+      "prepTime": 25,
+      "cookTime": 20,
+      "totalTime": 45,
+      "ingredients": [
+        {
+          "item": "चिकन लॉलीपॉप",
+          "amount": "12-15 पीस"
+        }
+      ],
+      "instructions": "1. चिकन लॉलीपॉप को धोकर सुखा लें। अदरक-लहसुन पेस्ट, लाल मिर्च पाउडर, नमक, मैदा, कॉर्नफ्लोर और फेंटा हुआ अंडा मिलाकर एक गाढ़ा घोल तैयार करें। लॉलीपॉप को इसमें अच्छी तरह कोट करें। 30 मिनट के लिए मैरीनेट करें।2. मध्यम आंच पर तेल गरम करें और लॉलीपॉप को सुनहरा और कुरकुरा होने तक, लगभग 10-12 मिनट तक तल लें। अतिरिक्त तेल सोखने के लिए पेपर टॉवल पर निकाल लें।3. एक अलग पैन या कड़ाही में 1 बड़ा चम्मच तेल गरम करें। बारीक कटा अदरक, लहसुन और हरी मिर्च डालकर 1 मिनट के लिए भूनें।4. कटा हुआ प्याज और शिमला मिर्च डालकर 2-3 मिनट के लिए तेज आंच पर भूनें, जब तक वे हल्के नरम न हो जाएं लेकिन उनका क्रंचीनेस बना रहे।5. सोया सॉस, चिली सॉस और टोमैटो केचप डालकर अच्छी तरह मिलाएं।6. कॉर्नफ्लोर का घोल डालें और लगातार चलाते रहें जब तक सॉस थोड़ा गाढ़ा न हो जाए।7. तले हुए चिकन लॉलीपॉप को सॉस में डालें और अच्छी तरह टॉस करें ताकि वे पूरी तरह कोट हो जाएं।8. गर्मागर्म स्पाइसी चिली चिकन लॉलीपॉप को स्प्रिंग अनियन से सजाकर तुरंत परोसें। यह फ्राइड राइस के साथ बहुत अच्छा लगता है।",
+      "difficultyLevel": "Medium",
+      "savedAt": 1760863146869
+    },
+    {
+      "name": "Fish and Chips Sizzler",
+      "description": "A playful twist on the classic Fish and Chips, served sizzling hot with crispy fish fillets, golden french fries, and a tangy tartar sauce, creating a delightful crunch and sizzle.",
+      "servings": 2,
+      "prepTime": 15,
+      "cookTime": 25,
+      "totalTime": 40,
+      "ingredients": [
+        {
+          "item": "Sizzler Plate",
+          "amount": "1",
+          "notes": "for serving"
+        },
+        {
+          "item": "White Fish Fillets",
+          "amount": "2",
+          "notes": "e.g., Cod, Tilapia, Basa"
+        },
+        {
+          "item": "French Fries",
+          "amount": "2 cups",
+          "notes": "prepared, frozen or fresh"
+        },
+        {
+          "item": "All-purpose Flour",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Beer or Soda Water",
+          "amount": "1/2 cup",
+          "notes": "for batter"
+        },
+        {
+          "item": "Baking Powder",
+          "amount": "1/2 tsp"
+        },
+        {
+          "item": "Lemon",
+          "amount": "1",
+          "notes": "sliced for garnish"
+        },
+        {
+          "item": "Oil",
+          "amount": "for deep frying"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste"
+        },
+        {
+          "item": "Black Pepper",
+          "amount": "1/4 tsp"
+        },
+        {
+          "item": "Tartar Sauce",
+          "amount": "1/4 cup",
+          "notes": "store-bought or homemade"
+        }
+      ],
+      "instructions": [
+        "1. Pat fish fillets dry. Season lightly with salt and pepper. For the batter, whisk together all-purpose flour, baking powder, a pinch of salt, and beer/soda water until smooth.",
+        "2. Heat oil for deep frying in a deep pot or fryer to 350°F (175°C).",
+        "3. Dip each fish fillet into the batter, ensuring it's fully coated. Carefully lower into the hot oil and fry for 5-7 minutes, or until golden brown and crispy. Drain on a wire rack.",
+        "4. While the fish is frying, cook the french fries according to package instructions until crispy and golden. Season immediately with salt.",
+        "5. Heat the sizzler plate on high heat on the stovetop until it's very hot and begins to smoke. Carefully brush with a minimal amount of oil.",
+        "6. Carefully place the crispy fried fish fillets and hot french fries onto the sizzling plate. Arrange lemon slices on the side.",
+        "7. Serve immediately with a generous dollop of tartar sauce on the side for dipping. The fish and chips will continue to sizzle, enhancing their aroma and warmth."
+      ],
+      "difficultyLevel": "Easy",
+      "savedAt": 1760966920319
+    },
+    {
+      "name": "Steamed White Rice",
+      "description": "A fundamental recipe for perfectly cooked fluffy white rice, suitable as a side dish for any meal.",
+      "servings": 4,
+      "prepTime": 5,
+      "cookTime": 30,
+      "totalTime": 35,
+      "ingredients": [
+        {
+          "item": "White rice",
+          "amount": "1 cup (200g)",
+          "notes": "rinsed"
+        },
+        {
+          "item": "Water",
+          "amount": "1.5 cups (360ml)"
+        },
+        {
+          "item": "Salt",
+          "amount": "0.5 teaspoon"
+        }
+      ],
+      "instructions": [
+        "Measure the rice into a fine-mesh sieve. Rinse the rice under cold running water until the water runs clear.",
+        "Combine the rinsed rice, water, and salt in a medium saucepan with a tight-fitting lid.",
+        "Bring the mixture to a boil over medium-high heat.",
+        "Once boiling, reduce the heat to the lowest setting immediately.",
+        "Cover the saucepan tightly with the lid. Do not remove the lid during cooking.",
+        "Simmer for 18-20 minutes, or until all the water has been absorbed.",
+        "Remove the saucepan from the heat, but keep the lid on. Let the rice rest for 10 minutes.",
+        "After resting, gently fluff the rice with a fork.",
+        "Serve immediately as a side dish."
+      ],
+      "difficultyLevel": "Easy",
+      "savedAt": 1762161094791
+    }
+  ],
+  "Sahil": [
+    {
+      "name": "Classic Malai Kofta",
+      "description": "Soft paneer and potato dumplings simmered in a rich, creamy, and mildly spiced tomato-cashew gravy, a popular Indian vegetarian dish.",
+      "servings": 4,
+      "prepTime": 30,
+      "cookTime": 40,
+      "totalTime": 70,
+      "ingredients": [
+        {
+          "item": "Paneer",
+          "amount": "200 grams",
+          "notes": "crumbled"
+        },
+        {
+          "item": "Potatoes",
+          "amount": "2 medium",
+          "notes": "boiled and mashed"
+        },
+        {
+          "item": "Cornflour or Maida (all-purpose flour)",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Green chili",
+          "amount": "1",
+          "notes": "finely chopped"
+        },
+        {
+          "item": "Ginger",
+          "amount": "1 teaspoon",
+          "notes": "grated"
+        },
+        {
+          "item": "Cilantro",
+          "amount": "2 tablespoons",
+          "notes": "fresh, chopped"
+        },
+        {
+          "item": "Salt",
+          "amount": "to taste",
+          "notes": "for koftas"
+        },
+        {
+          "item": "Oil",
+          "amount": "for deep frying"
+        },
+        {
+          "item": "Onions",
+          "amount": "2 medium",
+          "notes": "roughly chopped"
+        },
+        {
+          "item": "Tomatoes",
+          "amount": "3 medium",
+          "notes": "roughly chopped"
+        },
+        {
+          "item": "Cashews",
+          "amount": "1/4 cup",
+          "notes": "soaked in warm water for 15 minutes"
+        },
+        {
+          "item": "Ginger-garlic paste",
+          "amount": "1 tablespoon"
+        },
+        {
+          "item": "Green chilies",
+          "amount": "1-2",
+          "notes": "slit (optional)"
+        },
+        {
+          "item": "Heavy cream",
+          "amount": "1/2 cup"
+        },
+        {
+          "item": "Milk",
+          "amount": "1/4 cup"
+        },
+        {
+          "item": "Kasuri Methi (dried fenugreek leaves)",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Garam Masala",
+          "amount": "1 teaspoon"
+        },
+        {
+          "item": "Turmeric powder",
+          "amount": "1/2 teaspoon"
+        },
+        {
+          "item": "Red chili powder",
+          "amount": "1 teaspoon",
+          "notes": "or to taste"
+        },
+        {
+          "item": "Sugar",
+          "amount": "1/2 teaspoon",
+          "notes": "optional, to balance flavors"
+        },
+        {
+          "item": "Butter or oil",
+          "amount": "2 tablespoons",
+          "notes": "for gravy"
+        },
+        {
+          "item": "Bay leaf",
+          "amount": "1"
+        },
+        {
+          "item": "Cardamom pods",
+          "amount": "2-3",
+          "notes": "green"
+        },
+        {
+          "item": "Cinnamon stick",
+          "amount": "1 inch piece"
+        }
+      ],
+      "instructions": [
+        "To prepare koftas: In a bowl, combine crumbled paneer, mashed potatoes, cornflour, chopped green chili, grated ginger, chopped cilantro, and a pinch of salt. Mix well until a soft dough forms. Divide into 12-15 equal portions and gently roll into smooth balls.",
+        "Heat oil for deep frying in a heavy-bottomed pan over medium heat. Once hot, carefully slide the koftas into the oil, a few at a time. Fry until golden brown on all sides, then remove with a slotted spoon and drain excess oil on paper towels.",
+        "To prepare gravy base: In a separate pan, heat 2 tablespoons of butter or oil over medium heat. Add bay leaf, cardamom pods, and cinnamon stick and sauté for 30 seconds until fragrant.",
+        "Add roughly chopped onions and cook until translucent, about 5-7 minutes. Then add ginger-garlic paste and slit green chilies (if using) and sauté for another 2 minutes until the raw smell disappears.",
+        "Add roughly chopped tomatoes and soaked cashews. Cook for 8-10 minutes until tomatoes soften. Remove from heat and let it cool slightly. Discard whole spices, then blend the mixture into a very smooth paste using a blender, adding a little water if needed.",
+        "To cook the gravy: Return the blended paste to the same pan. Add turmeric powder, red chili powder, and salt. Cook on low to medium heat, stirring frequently, for 5-7 minutes until the gravy starts to thicken and oil separates from the sides.",
+        "Stir in milk, heavy cream, garam masala, and sugar (if using). Bring to a gentle simmer and cook for 3-5 minutes, allowing the flavors to meld. Crush kasuri methi between your palms and add to the gravy.",
+        "Just before serving, gently place the fried koftas into the simmering gravy. Heat through for 2-3 minutes. Avoid over-stirring to prevent breaking the koftas.",
+        "Garnish with fresh cilantro or a swirl of cream. Serve hot with naan, roti, or steamed basmati rice."
+      ],
+      "difficultyLevel": "Medium",
+      "savedAt": 1760819750984
+    },
+    {
+      "name": "Rice Kheer (Indian Rice Pudding)",
+      "description": "Rice Kheer is a beloved Indian dessert, a creamy and sweet rice pudding flavored with cardamom and nuts. This recipe is designed for beginners to create a comforting sweet treat from scratch. Patience is key for slow-cooking the milk and rice to achieve the perfect creamy consistency. Don't rush the simmering!",
+      "servings": 4,
+      "prepTime": 15,
+      "cookTime": 45,
+      "totalTime": 60,
+      "ingredients": [
+        {
+          "item": "Basmati rice (or any short-grain rice)",
+          "amount": "50 grams (about 1/4 cup)"
+        },
+        {
+          "item": "Full-fat milk",
+          "amount": "1 liter"
+        },
+        {
+          "item": "Granulated sugar",
+          "amount": "100 grams (about 1/2 cup), or to taste"
+        },
+        {
+          "item": "Green cardamom pods",
+          "amount": "4-5, crushed lightly"
+        },
+        {
+          "item": "Almonds",
+          "amount": "10-12, slivered or chopped"
+        },
+        {
+          "item": "Cashews",
+          "amount": "10-12, chopped"
+        },
+        {
+          "item": "Raisins",
+          "amount": "2 tablespoons"
+        },
+        {
+          "item": "Ghee (clarified butter)",
+          "amount": "1 teaspoon (optional, for frying nuts)"
+        },
+        {
+          "item": "Saffron strands",
+          "amount": "a few (optional, for garnish)"
+        }
+      ],
+      "instructions": [
+        "Begin by washing your hands thoroughly with soap and water.",
+        "Gather all your ingredients and kitchen tools: rice, milk, sugar, cardamom, nuts, raisins, ghee (optional), saffron (optional), a heavy-bottomed large pot or saucepan, a small pan (if frying nuts), measuring cups/spoons, and a chopping board with a knife.",
+        "Measure 50 grams (about 1/4 cup) of basmati rice. Place it in a fine-mesh sieve and rinse under cool running water until the water runs clear. Let it drain for a few minutes.",
+        "Using your fingers, gently crush the green cardamom pods to slightly open them. This helps release their aroma.",
+        "Chop the almonds and cashews into small pieces. Set aside.",
+        "If using saffron, soak a few strands in 1 tablespoon of warm milk and set aside.",
+        "If you wish to enhance the flavor and aroma of the nuts, you can lightly fry them. Place a small pan on medium heat, add 1 teaspoon of ghee (if using). Once hot, add the chopped almonds and cashews. Sauté for 1-2 minutes until they turn light golden. Add raisins and sauté for 15 seconds. Remove from heat and set aside.",
+        "Pour 1 liter of full-fat milk into a large, heavy-bottomed pot. The heavy bottom prevents the milk from burning easily.",
+        "Place the pot over medium-high heat. Bring the milk to a gentle boil, stirring occasionally to prevent it from sticking to the bottom.",
+        "Once the milk boils, reduce the heat to low immediately to maintain a simmer.",
+        "Add the rinsed and drained rice to the simmering milk. Stir well to prevent the rice from clumping at the bottom.",
+        "Add the crushed green cardamom pods to the milk and rice mixture.",
+        "Continue to cook on low heat, stirring frequently (every 2-3 minutes), for about 30-40 minutes. This slow cooking allows the rice to cook fully and release its starch, making the kheer creamy. The milk will also reduce and thicken.",
+        "During cooking, scrape down the sides and bottom of the pot frequently to prevent milk solids from sticking and burning. This also incorporates the rich 'malai' (milk cream) back into the kheer.",
+        "Check the rice for doneness after about 30 minutes. It should be very soft and mushy, almost dissolving into the milk. The kheer should have thickened to a creamy, pourable consistency.",
+        "Once the rice is cooked and the kheer has thickened, add 100 grams (1/2 cup) of granulated sugar. Stir well until the sugar completely dissolves.",
+        "Add the fried nuts and raisins (or plain nuts and raisins if not fried) to the kheer. Stir to combine.",
+        "Cook for another 5 minutes after adding sugar, stirring continuously, to allow the flavors to meld and for the kheer to thicken slightly more.",
+        "Turn off the heat.",
+        "If you soaked saffron, stir the saffron milk into the kheer now for color and fragrance.",
+        "Carefully ladle the Rice Kheer into serving bowls.",
+        "Serve Rice Kheer warm or chilled, garnished with a few more slivered nuts or a few strands of saffron (if desired)."
+      ],
+      "difficultyLevel": "Medium",
+      "savedAt": 1761586312670
+    },
+    {
+      "name": "Steamed White Rice",
+      "description": "A fundamental recipe for perfectly cooked fluffy white rice, suitable for any meal. This method works well for long-grain white rice like Basmati or Jasmine.",
+      "servings": 4,
+      "prepTime": 5,
+      "cookTime": 20,
+      "totalTime": 30,
+      "ingredients": [
+        {
+          "item": "White Rice",
+          "amount": "200 g",
+          "notes": "Basmati or Jasmine recommended"
+        },
+        {
+          "item": "Water",
+          "amount": "400 ml"
+        },
+        {
+          "item": "Salt",
+          "amount": "1 /2 teaspoon",
+          "notes": "optional"
+        }
+      ],
+      "instructions": [
+        "Gather all necessary ingredients and equipment, including a medium saucepan with a tight-fitting lid and measuring cups.",
+        "Place the rice in a fine-mesh sieve and rinse under cold running water until the water runs clear. This removes excess starch, leading to fluffier rice. Drain well.",
+        "Transfer the rinsed rice to the medium-sized saucepan.",
+        "Add the water and salt (if using) to the saucepan with the rice.",
+        "Bring the water to a rolling boil over medium-high heat. Keep an eye on it to prevent boiling over.",
+        "Once boiling, immediately reduce the heat to the lowest setting. Cover the saucepan tightly with the lid.",
+        "Cook for 18-20 minutes without lifting the lid. This is crucial for proper steam absorption.",
+        "After 18-20 minutes, remove the saucepan from the heat but keep the lid on. Let it rest for another 5-10 minutes. This allows the remaining steam to be absorbed, making the rice perfectly tender.",
+        "Carefully remove the lid and fluff the rice gently with a fork. Serve immediately as a side dish."
+      ],
+      "difficultyLevel": "Easy",
+      "savedAt": 1762161637623
+    }
+  ]
+}

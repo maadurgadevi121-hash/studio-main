@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "image-input-placeholder",
+      "description": "A placeholder showing various vegetables on a kitchen counter.",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "vegetables kitchen"
+    }
+  ]
+}
